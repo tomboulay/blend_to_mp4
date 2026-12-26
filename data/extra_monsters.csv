@@ -1,0 +1,51 @@
+name,type,subtype,size,source
+Beholder,Aberration,,Large,common
+Death Tyrant,Undead,,Large,common
+Beholder Zombie,Undead,,Large,common
+Spectator,Aberration,,Medium,common
+Mind Flayer,Aberration,,Medium,common
+Illithid,Aberration,,Medium,common
+Elder Brain,Aberration,,Large,common
+Intellect Devourer,Aberration,,Tiny,common
+Neogi,Aberration,,Small,common
+Carrion Crawler,Monstrosity,,Large,common
+Umber Hulk,Monstrosity,,Large,common
+Displacer Beast,Monstrosity,,Large,common
+Bulette,Monstrosity,,Large,common
+Hook Horror,Monstrosity,,Large,common
+Yuan-ti Abomination,Monstrosity,yuan-ti,Large,common
+Yuan-ti Pureblood,Humanoid,yuan-ti,Medium,common
+Githyanki,Humanoid,gith,Medium,common
+Githzerai,Humanoid,gith,Medium,common
+Kuo-toa,Humanoid,kuo-toa,Medium,common
+Slaad,Aberration,,Large,common
+Death Slaad,Aberration,,Medium,common
+Grell,Aberration,,Medium,common
+Nothic,Aberration,,Medium,common
+Flumph,Aberration,,Small,common
+Froghemoth,Monstrosity,,Huge,common
+Xanathar,Aberration,,Large,common
+Aarakocra,Humanoid,,Medium,common
+Tabaxi,Humanoid,,Medium,common
+Tortle,Humanoid,,Medium,common
+Firbolg,Humanoid,,Medium,common
+Kenku,Humanoid,,Medium,common
+Goliath,Humanoid,,Medium,common
+Warforged,Construct,,Medium,common
+Tiefling,Humanoid,,Medium,common
+Dragonborn,Humanoid,,Medium,common
+Aasimar,Humanoid,,Medium,common
+Genasi,Humanoid,,Medium,common
+Death Knight,Undead,,Medium,common
+Dracolich,Undead,,Huge,common
+Shadow Dragon,Dragon,,Large,common
+Banshee,Undead,,Medium,common
+Demogorgon,Fiend,demon,Huge,common
+Tiamat,Fiend,,Gargantuan,common
+Vecna,Undead,,Medium,common
+Strahd,Undead,vampire,Medium,common
+Meazel,Humanoid,,Medium,common
+Blink Dog,Fey,,Medium,common
+Cambion,Fiend,,Medium,common
+Fomorian,Giant,,Huge,common
+Helmed Horror,Construct,,Medium,common

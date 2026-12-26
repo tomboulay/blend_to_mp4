@@ -1,0 +1,32 @@
+# your models, renders and per-collection data (check each model's license before sharing)
+*.blend
+*.blend1
+*.stl
+*.obj
+*.mp4
+*.png
+*.jpg
+!/calibration/*
+/holograms/
+/polar/
+/look/
+/Minis/
+manifest*.csv
+/data/llm_cache.json
+ask.txt
+reply*.txt
+*.zip
+
+# installed by runpod/setup_runpod.sh
+/blender/
+
+# secrets: supply your own ANTHROPIC_API_KEY through the environment
+.env
+.env.*
+
+__pycache__/
+*.pyc
+*.tmp
+.venv/
+*.log
+.DS_Store

@@ -1,0 +1,2311 @@
+name,type,subtype,size,source
+Aboleth,Aberration,,Large,wotc-srd
+Acolyte,Humanoid,any race,Medium,wotc-srd
+Adult Black Dragon,Dragon,,Huge,wotc-srd
+Adult Blue Dragon,Dragon,,Huge,wotc-srd
+Adult Brass Dragon,Dragon,,Huge,wotc-srd
+Adult Bronze Dragon,Dragon,,Huge,wotc-srd
+Adult Copper Dragon,Dragon,,Huge,wotc-srd
+Adult Gold Dragon,Dragon,,Huge,wotc-srd
+Adult Green Dragon,Dragon,,Huge,wotc-srd
+Adult Red Dragon,Dragon,,Huge,wotc-srd
+Adult Silver Dragon,Dragon,,Huge,wotc-srd
+Adult White Dragon,Dragon,,Huge,wotc-srd
+Air Elemental,Elemental,,Large,wotc-srd
+Ancient Black Dragon,Dragon,,Gargantuan,wotc-srd
+Ancient Blue Dragon,Dragon,,Gargantuan,wotc-srd
+Ancient Brass Dragon,Dragon,,Gargantuan,wotc-srd
+Ancient Bronze Dragon,Dragon,,Gargantuan,wotc-srd
+Ancient Copper Dragon,Dragon,,Gargantuan,wotc-srd
+Ancient Gold Dragon,Dragon,,Gargantuan,wotc-srd
+Ancient Green Dragon,Dragon,,Gargantuan,wotc-srd
+Ancient Red Dragon,Dragon,,Gargantuan,wotc-srd
+Ancient Silver Dragon,Dragon,,Gargantuan,wotc-srd
+Ancient White Dragon,Dragon,,Gargantuan,wotc-srd
+Androsphinx,Monstrosity,,Large,wotc-srd
+Animated Armor,Construct,,Medium,wotc-srd
+Ankheg,Monstrosity,,Large,wotc-srd
+Ape,Beast,,Medium,wotc-srd
+Archmage,Humanoid,any race,Medium,wotc-srd
+Assassin,Humanoid,any race,Medium,wotc-srd
+Awakened Shrub,Plant,,Small,wotc-srd
+Awakened Tree,Plant,,Huge,wotc-srd
+Axe Beak,Beast,,Large,wotc-srd
+Azer,Elemental,,Medium,wotc-srd
+Baboon,Beast,,Small,wotc-srd
+Badger,Beast,,Tiny,wotc-srd
+Balor,Fiend,demon,Huge,wotc-srd
+Bandit,Humanoid,any race,Medium,wotc-srd
+Bandit Captain,Humanoid,any race,Medium,wotc-srd
+Barbed Devil,Fiend,devil,Medium,wotc-srd
+Basilisk,Monstrosity,,Medium,wotc-srd
+Bat,Beast,,Tiny,wotc-srd
+Bearded Devil,Fiend,devil,Medium,wotc-srd
+Behir,Monstrosity,,Huge,wotc-srd
+Berserker,Humanoid,any race,Medium,wotc-srd
+Black Bear,Beast,,Medium,wotc-srd
+Black Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Black Pudding,Ooze,,Large,wotc-srd
+Blink Dog,Fey,,Medium,wotc-srd
+Blood Hawk,Beast,,Small,wotc-srd
+Blue Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Boar,Beast,,Medium,wotc-srd
+Bone Devil,Fiend,devil,Large,wotc-srd
+Brass Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Bronze Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Brown Bear,Beast,,Large,wotc-srd
+Bugbear,Humanoid,goblinoid,Medium,wotc-srd
+Bulette,Monstrosity,,Large,wotc-srd
+Camel,Beast,,Large,wotc-srd
+Cat,Beast,,Tiny,wotc-srd
+Centaur,Monstrosity,,Large,wotc-srd
+Chain Devil,Fiend,devil,Medium,wotc-srd
+Chimera,Monstrosity,,Large,wotc-srd
+Chuul,Aberration,,Large,wotc-srd
+Clay Golem,Construct,,Large,wotc-srd
+Cloaker,Aberration,,Large,wotc-srd
+Cloud Giant,Giant,,Huge,wotc-srd
+Cockatrice,Monstrosity,,Small,wotc-srd
+Commoner,Humanoid,any race,Medium,wotc-srd
+Constrictor Snake,Beast,,Large,wotc-srd
+Copper Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Couatl,Celestial,,Medium,wotc-srd
+Crab,Beast,,Tiny,wotc-srd
+Crocodile,Beast,,Large,wotc-srd
+Cult Fanatic,Humanoid,any race,Medium,wotc-srd
+Cultist,Humanoid,any race,Medium,wotc-srd
+Darkmantle,Monstrosity,,Small,wotc-srd
+Death Dog,Monstrosity,,Medium,wotc-srd
+Deep Gnome (Svirfneblin),Humanoid,gnome,Small,wotc-srd
+Deer,Beast,,Medium,wotc-srd
+Deva,Celestial,,Medium,wotc-srd
+Dire Wolf,Beast,,Large,wotc-srd
+Djinni,Elemental,,Large,wotc-srd
+Doppelganger,Monstrosity,shapechanger,Medium,wotc-srd
+Draft Horse,Beast,,Large,wotc-srd
+Dragon Turtle,Dragon,,Gargantuan,wotc-srd
+Dretch,Fiend,demon,Small,wotc-srd
+Drider,Monstrosity,,Large,wotc-srd
+Drow,Humanoid,elf,Medium,wotc-srd
+Druid,Humanoid,any race,Medium,wotc-srd
+Dryad,Fey,,Medium,wotc-srd
+Duergar,Humanoid,dwarf,Medium,wotc-srd
+Dust Mephit,Elemental,,Small,wotc-srd
+Eagle,Beast,,Small,wotc-srd
+Earth Elemental,Elemental,,Large,wotc-srd
+Efreeti,Elemental,,Large,wotc-srd
+Elephant,Beast,,Huge,wotc-srd
+Elk,Beast,,Large,wotc-srd
+Erinyes,Fiend,devil,Medium,wotc-srd
+Ettercap,Monstrosity,,Medium,wotc-srd
+Ettin,Giant,,Large,wotc-srd
+Fire Elemental,Elemental,,Large,wotc-srd
+Fire Giant,Giant,,Huge,wotc-srd
+Flesh Golem,Construct,,Medium,wotc-srd
+Flying Snake,Beast,,Tiny,wotc-srd
+Flying Sword,Construct,,Small,wotc-srd
+Frog,Beast,,Tiny,wotc-srd
+Frost Giant,Giant,,Huge,wotc-srd
+Gargoyle,Elemental,,Medium,wotc-srd
+Gelatinous Cube,Ooze,,Large,wotc-srd
+Ghast,Undead,,Medium,wotc-srd
+Ghost,Undead,,Medium,wotc-srd
+Ghoul,Undead,,Medium,wotc-srd
+Giant Ape,Beast,,Huge,wotc-srd
+Giant Badger,Beast,,Medium,wotc-srd
+Giant Bat,Beast,,Large,wotc-srd
+Giant Boar,Beast,,Large,wotc-srd
+Giant Centipede,Beast,,Small,wotc-srd
+Giant Constrictor Snake,Beast,,Huge,wotc-srd
+Giant Crab,Beast,,Medium,wotc-srd
+Giant Crocodile,Beast,,Huge,wotc-srd
+Giant Eagle,Beast,,Large,wotc-srd
+Giant Elk,Beast,,Huge,wotc-srd
+Giant Fire Beetle,Beast,,Small,wotc-srd
+Giant Frog,Beast,,Medium,wotc-srd
+Giant Goat,Beast,,Large,wotc-srd
+Giant Hyena,Beast,,Large,wotc-srd
+Giant Lizard,Beast,,Large,wotc-srd
+Giant Octopus,Beast,,Large,wotc-srd
+Giant Owl,Beast,,Large,wotc-srd
+Giant Poisonous Snake,Beast,,Medium,wotc-srd
+Giant Rat,Beast,,Small,wotc-srd
+Giant Rat (Diseased),Beast,,Small,wotc-srd
+Giant Scorpion,Beast,,Large,wotc-srd
+Giant Sea Horse,Beast,,Large,wotc-srd
+Giant Shark,Beast,,Huge,wotc-srd
+Giant Spider,Beast,,Large,wotc-srd
+Giant Toad,Beast,,Large,wotc-srd
+Giant Vulture,Beast,,Large,wotc-srd
+Giant Wasp,Beast,,Medium,wotc-srd
+Giant Weasel,Beast,,Medium,wotc-srd
+Giant Wolf Spider,Beast,,Medium,wotc-srd
+Gibbering Mouther,Aberration,,Medium,wotc-srd
+Glabrezu,Fiend,demon,Large,wotc-srd
+Gladiator,Humanoid,any race,Medium,wotc-srd
+Gnoll,Humanoid,gnoll,Medium,wotc-srd
+Goat,Beast,,Medium,wotc-srd
+Goblin,Humanoid,goblinoid,Small,wotc-srd
+Gold Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Gorgon,Monstrosity,,Large,wotc-srd
+Gray Ooze,Ooze,,Medium,wotc-srd
+Green Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Green Hag,Fey,,Medium,wotc-srd
+Grick,Monstrosity,,Medium,wotc-srd
+Griffon,Monstrosity,,Large,wotc-srd
+Grimlock,Humanoid,grimlock,Medium,wotc-srd
+Guard,Humanoid,any race,Medium,wotc-srd
+Guardian Naga,Monstrosity,,Large,wotc-srd
+Gynosphinx,Monstrosity,,Large,wotc-srd
+Half-Red Dragon Veteran,Humanoid,human,Medium,wotc-srd
+Harpy,Monstrosity,,Medium,wotc-srd
+Hawk,Beast,,Tiny,wotc-srd
+Hell Hound,Fiend,,Medium,wotc-srd
+Hezrou,Fiend,demon,Large,wotc-srd
+Hill Giant,Giant,,Huge,wotc-srd
+Hippogriff,Monstrosity,,Large,wotc-srd
+Hobgoblin,Humanoid,goblinoid,Medium,wotc-srd
+Homunculus,Construct,,Tiny,wotc-srd
+Horned Devil,Fiend,devil,Large,wotc-srd
+Hunter Shark,Beast,,Large,wotc-srd
+Hydra,Monstrosity,,Huge,wotc-srd
+Hyena,Beast,,Medium,wotc-srd
+Ice Devil,Fiend,devil,Large,wotc-srd
+Ice Mephit,Elemental,,Small,wotc-srd
+Imp,Fiend,devil,Tiny,wotc-srd
+Invisible Stalker,Elemental,,Medium,wotc-srd
+Iron Golem,Construct,,Large,wotc-srd
+Jackal,Beast,,Small,wotc-srd
+Killer Whale,Beast,,Huge,wotc-srd
+Knight,Humanoid,any race,Medium,wotc-srd
+Kobold,Humanoid,kobold,Small,wotc-srd
+Kraken,Monstrosity,titan,Gargantuan,wotc-srd
+Lamia,Monstrosity,,Large,wotc-srd
+Lemure,Fiend,devil,Medium,wotc-srd
+Lich,Undead,,Medium,wotc-srd
+Lion,Beast,,Large,wotc-srd
+Lizard,Beast,,Tiny,wotc-srd
+Lizardfolk,Humanoid,lizardfolk,Medium,wotc-srd
+Mage,Humanoid,any race,Medium,wotc-srd
+Magma Mephit,Elemental,,Small,wotc-srd
+Magmin,Elemental,,Small,wotc-srd
+Mammoth,Beast,,Huge,wotc-srd
+Manticore,Monstrosity,,Large,wotc-srd
+Marilith,Fiend,demon,Large,wotc-srd
+Mastiff,Beast,,Medium,wotc-srd
+Medusa,Monstrosity,,Medium,wotc-srd
+Merfolk,Humanoid,merfolk,Medium,wotc-srd
+Merrow,Monstrosity,,Large,wotc-srd
+Mimic,Monstrosity,shapechanger,Medium,wotc-srd
+Minotaur,Monstrosity,,Large,wotc-srd
+Minotaur Skeleton,Undead,,Large,wotc-srd
+Mule,Beast,,Medium,wotc-srd
+Mummy,Undead,,Medium,wotc-srd
+Mummy Lord,Undead,,Medium,wotc-srd
+Nalfeshnee,Fiend,demon,Large,wotc-srd
+Night Hag,Fiend,,Medium,wotc-srd
+Nightmare,Fiend,,Large,wotc-srd
+Noble,Humanoid,any race,Medium,wotc-srd
+Ochre Jelly,Ooze,,Large,wotc-srd
+Octopus,Beast,,Small,wotc-srd
+Ogre,Giant,,Large,wotc-srd
+Ogre Zombie,Undead,,Large,wotc-srd
+Oni,Giant,,Large,wotc-srd
+Orc,Humanoid,orc,Medium,wotc-srd
+Otyugh,Aberration,,Large,wotc-srd
+Owl,Beast,,Tiny,wotc-srd
+Owlbear,Monstrosity,,Large,wotc-srd
+Panther,Beast,,Medium,wotc-srd
+Pegasus,Celestial,,Large,wotc-srd
+Phase Spider,Monstrosity,,Large,wotc-srd
+Pit Fiend,Fiend,devil,Large,wotc-srd
+Planetar,Celestial,,Large,wotc-srd
+Plesiosaurus,Beast,,Large,wotc-srd
+Poisonous Snake,Beast,,Tiny,wotc-srd
+Polar Bear,Beast,,Large,wotc-srd
+Pony,Beast,,Medium,wotc-srd
+Priest,Humanoid,any race,Medium,wotc-srd
+Pseudodragon,Dragon,,Tiny,wotc-srd
+Purple Worm,Monstrosity,,Gargantuan,wotc-srd
+Quasit,Fiend,demon,Tiny,wotc-srd
+Quipper,Beast,,Tiny,wotc-srd
+Rakshasa,Fiend,,Medium,wotc-srd
+Rat,Beast,,Tiny,wotc-srd
+Raven,Beast,,Tiny,wotc-srd
+Red Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Reef Shark,Beast,,Medium,wotc-srd
+Remorhaz,Monstrosity,,Huge,wotc-srd
+Rhinoceros,Beast,,Large,wotc-srd
+Riding Horse,Beast,,Large,wotc-srd
+Roc,Monstrosity,,Gargantuan,wotc-srd
+Roper,Monstrosity,,Large,wotc-srd
+Rug of Smothering,Construct,,Large,wotc-srd
+Rust Monster,Monstrosity,,Medium,wotc-srd
+Saber-Toothed Tiger,Beast,,Large,wotc-srd
+Sahuagin,Humanoid,sahuagin,Medium,wotc-srd
+Salamander,Elemental,,Large,wotc-srd
+Satyr,Fey,,Medium,wotc-srd
+Scorpion,Beast,,Tiny,wotc-srd
+Scout,Humanoid,any race,Medium,wotc-srd
+Sea Hag,Fey,,Medium,wotc-srd
+Sea Horse,Beast,,Tiny,wotc-srd
+Shadow,Undead,,Medium,wotc-srd
+Shambling Mound,Plant,,Large,wotc-srd
+Shield Guardian,Construct,,Large,wotc-srd
+Shrieker,Plant,,Medium,wotc-srd
+Silver Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Skeleton,Undead,,Medium,wotc-srd
+Solar,Celestial,,Large,wotc-srd
+Specter,Undead,,Medium,wotc-srd
+Spider,Beast,,Tiny,wotc-srd
+Spirit Naga,Monstrosity,,Large,wotc-srd
+Sprite,Fey,,Tiny,wotc-srd
+Spy,Humanoid,any race,Medium,wotc-srd
+Steam Mephit,Elemental,,Small,wotc-srd
+Stirge,Beast,,Tiny,wotc-srd
+Stone Giant,Giant,,Huge,wotc-srd
+Stone Golem,Construct,,Large,wotc-srd
+Storm Giant,Giant,,Huge,wotc-srd
+Succubus/Incubus,Fiend,shapechanger,Medium,wotc-srd
+Swarm of Bats,Beast,Swarm,Medium,wotc-srd
+Swarm of Beetles,Beast,Swarm,Medium,wotc-srd
+Swarm of Centipedes,Beast,Swarm,Medium,wotc-srd
+Swarm of Insects,Beast,Swarm,Medium,wotc-srd
+Swarm of Poisonous Snakes,Beast,Swarm,Medium,wotc-srd
+Swarm of Quippers,Beast,Swarm,Medium,wotc-srd
+Swarm of Rats,Beast,Swarm,Medium,wotc-srd
+Swarm of Ravens,Beast,Swarm,Medium,wotc-srd
+Swarm of Spiders,Beast,Swarm,Medium,wotc-srd
+Swarm of Wasps,Beast,Swarm,Medium,wotc-srd
+Tarrasque,Monstrosity,titan,Gargantuan,wotc-srd
+Thug,Humanoid,any race,Medium,wotc-srd
+Tiger,Beast,,Large,wotc-srd
+Treant,Plant,,Huge,wotc-srd
+Tribal Warrior,Humanoid,any race,Medium,wotc-srd
+Triceratops,Beast,,Huge,wotc-srd
+Troll,Giant,,Large,wotc-srd
+Tyrannosaurus Rex,Beast,,Huge,wotc-srd
+Unicorn,Celestial,,Large,wotc-srd
+Vampire,Undead,shapechanger,Medium,wotc-srd
+Vampire Spawn,Undead,,Medium,wotc-srd
+Veteran,Humanoid,any race,Medium,wotc-srd
+Violet Fungus,Plant,,Medium,wotc-srd
+Vrock,Fiend,demon,Large,wotc-srd
+Vulture,Beast,,Medium,wotc-srd
+Warhorse,Beast,,Large,wotc-srd
+Warhorse Skeleton,Undead,,Large,wotc-srd
+Water Elemental,Elemental,,Large,wotc-srd
+Weasel,Beast,,Tiny,wotc-srd
+Werebear,Humanoid,human,Medium,wotc-srd
+Wereboar,Humanoid,human,Medium,wotc-srd
+Wererat,Humanoid,human,Medium,wotc-srd
+Weretiger,Humanoid,human,Medium,wotc-srd
+Werewolf,Humanoid,human,Medium,wotc-srd
+White Dragon Wyrmling,Dragon,,Medium,wotc-srd
+Wight,Undead,,Medium,wotc-srd
+Will-o'-Wisp,Undead,,Tiny,wotc-srd
+Winter Wolf,Monstrosity,,Large,wotc-srd
+Wolf,Beast,,Medium,wotc-srd
+Worg,Monstrosity,,Large,wotc-srd
+Wraith,Undead,,Medium,wotc-srd
+Wyvern,Dragon,,Large,wotc-srd
+Xorn,Elemental,,Medium,wotc-srd
+Young Black Dragon,Dragon,,Large,wotc-srd
+Young Blue Dragon,Dragon,,Large,wotc-srd
+Young Brass Dragon,Dragon,,Large,wotc-srd
+Young Bronze Dragon,Dragon,,Large,wotc-srd
+Young Copper Dragon,Dragon,,Large,wotc-srd
+Young Gold Dragon,Dragon,,Large,wotc-srd
+Young Green Dragon,Dragon,,Large,wotc-srd
+Young Red Dragon,Dragon,,Large,wotc-srd
+Young Silver Dragon,Dragon,,Large,wotc-srd
+Young White Dragon,Dragon,,Large,wotc-srd
+Zombie,Undead,,Medium,wotc-srd
+A-mi-kuk,Aberration,,Huge,tob2
+Aalpamac,Monstrosity,,Huge,tob2
+Aatxe,Celestial,shapechanger,Large,cc
+Abaasy,Giant,,Huge,tob3
+Abbanith Giant,Giant,,Large,tob2
+Aboleth Thrall,Humanoid,,Medium,menagerie
+"Aboleth, Nihilith",Undead,,Large,tob
+Abominable Beauty,Fey,,Medium,tob
+Abominable Snowman,Monstrosity,,Large,menagerie
+Accursed Defiler,Undead,,Medium,tob
+Accursed Guardian Naga,Monstrosity,,Large,menagerie
+Accursed Spirit Naga,Monstrosity,,Large,menagerie
+Acid Ant,Monstrosity,,Small,cc
+Adult Amethyst Dragon,Dragon,,Huge,menagerie
+Adult Black Dragon Lich,Undead,,Huge,menagerie
+Adult Boreal Dragon,Dragon,,Huge,tob2
+Adult Cave Dragon,Dragon,,Huge,tob
+Adult Earth Dragon,Dragon,,Huge,menagerie
+Adult Emerald Dragon,Dragon,,Huge,menagerie
+Adult Flame Dragon,Dragon,,Huge,tob
+Adult Imperial Dragon,Dragon,,Huge,tob2
+Adult Light Dragon,Dragon,,Huge,cc
+Adult Mithral Dragon,Dragon,,Huge,tob
+Adult Rime Worm,Elemental,,Large,tob
+Adult River Dragon,Dragon,,Huge,menagerie
+Adult Sapphire Dragon,Dragon,,Huge,menagerie
+Adult Sea Dragon,Dragon,,Huge,tob
+Adult Shadow Dragon,Dragon,,Huge,menagerie
+Adult Void Dragon,Dragon,,Huge,tob
+Adult Wasteland Dragon,Dragon,,Huge,cc
+Adult Wind Dragon,Dragon,,Huge,tob
+Agnibarra,Monstrosity,,Small,cc
+Ahu-Nixta,Aberration,,Large,cc
+Ahu-Nixta Cataphract,Aberration,,Large,tob2
+Ahu-Nixta Drudge,Aberration,,Medium,tob2
+Ahu-Nixta Mechanon,Construct,,Medium,tob3
+Ahuizotl,Monstrosity,,Small,cc
+Akaasit,Construct,,Medium,tob2
+Akanka,Fey,,Medium,tob3
+Akhlut,Beast,,Large,tob2
+Akkorokamui,Celestial,,Gargantuan,tob3
+Aklea,Celestial,,Gargantuan,menagerie
+Akyishigal,Fiend,,Large,tob-2023
+Al-Aeshma Genie,Elemental,,Large,tob
+Ala,Fey,,Medium,tob
+Alabaster Tree,Celestial,,Huge,cc
+Alabroza,Monstrosity,,Small,tob3
+"Alabroza, Bloodfiend",Fiend,,Small,tob3
+Alazai,Elemental,,Large,tob3
+Albino Death Weasel,Beast,,Large,cc
+Alchemical Apprentice,Ooze,,Small,cc
+Alchemical Golem,Construct,,Large,cc
+Alchemical Skunk,Monstrosity,,Small,tob2
+Alchemist,Humanoid,,Medium,menagerie
+Alchemist Archer,Humanoid,elf,Medium,cc
+Alehouse Drake,Dragon,,Tiny,tob
+Algorith,Construct,,Medium,tob
+Alke,Monstrosity,,Large,tob3
+Alkonost,Monstrosity,,Small,cc
+Alligator,Beast,,Medium,tob2
+Alligator Turtle,Beast,,Medium,tob2
+Alliumite,Plant,,Small,cc
+"Alliumite, Husker",Plant,,Medium,tob3
+"Alliumite, Rapscallion",Plant,,Small,tob3
+Allosaurus,Beast,,Huge,menagerie
+Alnaar,Fiend,demon,Large,cc
+Alp,Fey,shapechanger,Small,cc
+Alpha Fish,Beast,,Large,tob2
+Alpha Werewolf,Humanoid,,Medium,menagerie
+Alpha Yek,Fiend,demon,Medium,cc
+Alpine Creeper,Plant,,Huge,tob3
+Alseid,Monstrosity,,Medium,tob
+Alseid Grovekeeper,Monstrosity,,Medium,tob
+"Alseid, Woad Warrior",Monstrosity,,Medium,tob3
+Altar Flame Golem,Construct,,Large,cc
+Amber Ooze,Ooze,,Large,tob2
+Ambush Hag,Fey,,medium,blackflag
+Amethyst Dragon Wyrmling,Dragon,,Medium,menagerie
+Ammut,Celestial,,Large,cc
+Amphibolt,Monstrosity,,Large,tob3
+Amphiptere,Beast,,Medium,tob
+Ancient Aboleth,Aberration,,Huge,menagerie
+Ancient Amethyst Dragon,Dragon,,Gargantuan,menagerie
+Ancient Boreal Dragon,Dragon,,Gargantuan,tob2
+Ancient Cave Dragon,Dragon,,Gargantuan,tob-2023
+Ancient Earth Dragon,Dragon,,Gargantuan,menagerie
+Ancient Emerald Dragon,Dragon,,Gargantuan,menagerie
+Ancient Flame Dragon,Dragon,,Gargantuan,tob
+Ancient Imperial Dragon,Dragon,,Gargantuan,tob2
+Ancient Light Dragon,Dragon,,Gargantuan,cc
+Ancient Mandriano,Plant,,Huge,cc
+Ancient Mithral Dragon,Dragon,,Gargantuan,tob
+Ancient River Dragon,Dragon,,Gargantuan,menagerie
+Ancient Sapphire Dragon,Dragon,,Gargantuan,menagerie
+Ancient Sea Dragon,Dragon,,Gargantuan,tob
+Ancient Shadow Dragon,Dragon,,Gargantuan,menagerie
+Ancient Titan,Celestial,titan,Gargantuan,tob
+Ancient Void Dragon,Dragon,,Gargantuan,tob
+Ancient Wasteland Dragon,Dragon,,Gargantuan,cc
+Ancient Wind Dragon,Dragon,,Gargantuan,tob
+Andrenjinyi,Celestial,,Gargantuan,tob
+Angatra,Undead,,Medium,tob
+Angel of Judgment,Celestial,,Huge,tob2
+"Angel, Chained",Celestial,,Medium,tob
+"Angel, Haladron",Celestial,,Tiny,tob3
+"Angel, Kalkydra",Celestial,,Huge,tob3
+"Angel, Pelagic Deva",Celestial,,Medium,tob3
+"Angel, Psychopomp",Celestial,,Medium,tob3
+"Angel, Shrouded",Celestial,,Medium,tob3
+"Angel, Zirnitran",Celestial,,Huge,tob3
+Angelic Enforcer,Celestial,,Large,tob2
+Angler Worm,Monstrosity,,Huge,tob
+"Animal Lord, Mammoth Queen",Fey,,Huge,tob3
+Animated Bearskin Rug,Construct,,Large,tob2
+Animated Instrument,Construct,,Tiny,tob3
+"Animated Instrument, Quartet",Construct,,Large,tob3
+"Animated Instrument, Symphony",Construct,,Gargantuan,tob3
+Animated Offal,Ooze,,Huge,tob3
+Aniwye,Monstrosity,shapechanger,Large,tob2
+Ankheg Queen,Monstrosity,,Huge,menagerie
+Ankheg Spawn,Monstrosity,,Medium,menagerie
+Ankou Soul Herald,Dragon,,Gargantuan,cc
+Ankou Soul Seeker,Dragon,,Large,cc
+Ankylosaurus,Beast,,Huge,menagerie
+Annelidast,Monstrosity,,Huge,tob-2023
+Anophiloi,Monstrosity,,Small,cc
+Anubian,Elemental,,Medium,tob
+Anzu,Monstrosity,,Large,tob2
+Apau Perape,Fiend,demon,Large,tob
+Apaxrusl,Construct,,Medium,tob2
+"Ape, Giant",Beast,,huge,blackflag
+Aphasian Abomination,Construct,,Large,tob3
+Apprentice Mage,Humanoid,,Medium,menagerie
+Arachnocrat,Fiend,devil,Medium,tob2
+Arbeyach,Fiend,devil,Large,tob
+Arborcyte,Plant,,Large,cc
+Arboreal Grappler,Aberration,,Medium,tob
+Arcamag,Monstrosity,shapechanger,Tiny,cc
+Arcanaphage,Monstrosity,,Medium,cc
+Arcane Blademaster,Humanoid,,Medium,menagerie
+Arcane Leviathan,Construct,,Gargantuan,tob3
+Arcane Scavenger,Construct,,Large,tob3
+Archaeopteryx,Beast,,Tiny,cc
+Archdruid,Humanoid,Any Lineage,medium,blackflag
+Archfey,Fey,,Medium,menagerie
+"Archon, Siege",Celestial,,Huge,tob3
+"Archon, Ursan",Celestial,,Large,tob3
+"Archon, Word",Celestial,,Tiny,tob3
+Archpriest,Humanoid,,Medium,menagerie
+Aridni,Fey,,Small,tob
+Armory Golem,Construct,,Large,cc
+Arx,Fiend,,Large,tob-2023
+Asanbosam,Aberration,,Large,tob
+Ascetic Grandmaster,Humanoid,,Medium,menagerie
+Ash Drake,Dragon,,Small,tob
+Ash Phoenix,Undead,,Large,tob2
+Ashen Custodian,Fey,,Medium,tob2
+Ashwalker,Undead,,Medium,tob-2023
+Asp Vine,Plant,,Medium,tob3
+Astral Devourer,Aberration,,Medium,tob2
+Astral Snapper,Aberration,,Medium,cc
+Astralsupial,Beast,,Medium,tob3
+Astri,Celestial,,Small,tob2
+Attercroppe,Fey,,Tiny,tob2
+August Rooster,Monstrosity,,Medium,tob2
+Aural Hunter,Aberration,,Large,tob3
+Aurora Horribilis,Aberration,,Large,tob2
+Automata Devil,Fiend,devil,Large,tob
+Avalanche Screamer,Aberration,,Large,tob2
+Avatar of Shoth,Aberration,shoth,Gargantuan,cc
+Avestruzii,Humanoid,,Medium,tob3
+Avestruzii Champion,Humanoid,,Medium,tob3
+Aviere,Celestial,,Tiny,tob2
+Avulzor,Aberration,,Large,tob2
+Azeban,Fey,,Medium,cc
+Azer Forgemaster,Elemental,,Medium,menagerie
+Azi Dahaka,Dragon,,Huge,cc
+Aziza,Fey,,Tiny,tob3
+Azza Gremlin,Fey,,Small,tob
+"Baba Yaga's Horsemen, Black Night",Fey,,Medium,tob
+"Baba Yaga's Horsemen, Bright Day",Fey,,Medium,tob
+"Baba Yaga's Horsemen, Red Sun",Fey,,Medium,tob
+Baba Yaga’s Horsemen,Fey,,Medium,tob-2023
+Backup Holler Spider,Beast,,Tiny,tob2
+"Badger, Giant",Beast,,medium,blackflag
+Bagiennik,Aberration,,Medium,tob
+Balara,Undead,,large,blackflag
+Baleful Miasma,Elemental,,Medium,tob3
+Baliri Demon,Fiend,demon,Medium,tob2
+Balloon Spider,Beast,,Medium,tob2
+Balor General,Fiend,,Huge,menagerie
+Bandit Lord,Humanoid,any race,Medium,tob
+Bannik,Fey,,Medium,tob3
+Banshee,Undead,,Medium,menagerie
+Bar Brawl,Humanoid,,Huge,cc
+Bard,Humanoid,Any Lineage,medium,blackflag
+Barometz,Plant,,Large,tob2
+Barong,Celestial,,Large,cc
+Bastet Temple Cat,Monstrosity,,Small,tob
+"Bat, Giant",Beast,,large,blackflag
+"Bat, Swarm of Bats",Swarm,,medium,blackflag
+Bathhouse Drake,Dragon,,Medium,cc
+Beach Weird,Elemental,,Large,tob3
+Bear King,Fey,,Medium,tob-2023
+"Bear, Black",Beast,,medium,blackflag
+"Bear, Brown",Beast,,large,blackflag
+"Bear, Polar",Beast,,large,blackflag
+Bearfolk,Humanoid,bearfolk,Medium,tob
+Bearfolk Chieftain,Humanoid,bearfolk,Medium,cc
+Bearfolk Thunderstomper,Humanoid,,Medium,tob3
+Bearing Golem,Construct,,Medium,tob2
+Bearmit Crab,Monstrosity,,Large,cc
+"Beetle, Clacker Soldier",Beast,,Small,tob3
+"Beetle, Clacker Swarm",Beast,,Medium,tob3
+Befouled Weird,Elemental,,Medium,tob2
+Beggar Ghoul,Undead,,Medium,tob
+Beheaded Vengeful Spirit,Undead,,Medium,tob-2023
+Behir Magus,Monstrosity,,Huge,menagerie
+Behtu,Humanoid,,Small,tob
+Beli,Fey,,Small,tob
+Belu,Giant,,Huge,tob3
+Berberoka,Giant,,Large,tob3
+Bereginyas,Fey,,Tiny,tob
+Berstuc,Fiend,demon,Large,tob
+Bilwis,Elemental,,Medium,cc
+Birgemon Seal,Aberration,,Medium,tob3
+Black Crier,Undead,,Medium,tob2
+Black Knight Commander,Humanoid,any race,Medium,tob
+Black Patch,Ooze,,Large,tob3
+Black Shuck,Fiend,,Large,tob3
+Black Sun Orc,Humanoid,orc,Medium,cc
+Black Sun Priestess,Humanoid,orc,Medium,cc
+Blackguard,Humanoid,,Medium,menagerie
+Blaspheming Hand,Fiend,,Large,tob3
+Bleakheart,Undead,,Medium,tob2
+Blemmyes,Monstrosity,,Large,tob
+Blestsessebe,Celestial,,Large,tob3
+Bloatblossom,Plant,,medium,blackflag
+Bloated Ghoul,Undead,,Medium,tob2
+Blood Barnacle,Beast,,Tiny,tob3
+Blood Elemental,Elemental,,Large,cc
+Blood Flurry,Aberration,,Medium,tob3
+Blood Giant,Giant,,Huge,cc
+Blood Hag,Fey,,Medium,tob
+Blood Imp,Fiend,devil,Tiny,tob2
+Blood Ooze,Ooze,,Large,cc
+Blood Zombie,Undead,,Medium,cc
+Bloodsapper,Aberration,,Medium,tob2
+Bloodstone Sentinel,Construct,,Large,tob2
+Bloody Bones,Monstrosity,,Medium,cc
+"Boar, Giant",Beast,,large,blackflag
+Boggard,Humanoid,,Medium,menagerie
+Boggard Bravo,Humanoid,,Medium,menagerie
+Boggard Sovereign,Humanoid,,Large,menagerie
+Boloti,Fey,,Tiny,tob
+Bolt-Thrower,Construct,,Small,menagerie
+Bone Collective,Undead,,Small,tob
+Bone Collector,Undead,,Small,tob3
+Bone Colossus,Undead,,Gargantuan,tob2
+Bone Crab,Beast,,Small,tob
+Bone Golem,Construct,,Medium,cc
+Bone Lord,Undead,,Huge,tob3
+Bone Swarm,Undead,Swarm,Large,tob
+Bonepowder Ghoul,Undead,,Small,tob
+Boneshard Wraith,Undead,,Medium,tob2
+Bonespitter,Monstrosity,,Gargantuan,tob2
+Bookkeeper,Construct,,Tiny,cc
+Boomer,Plant,,Medium,tob2
+Boot Grabber,Aberration,,Small,cc
+Boreal Dragon Wyrmling,Dragon,,Medium,tob2
+Boreas’ Chosen,Humanoid,any race,Medium,tob2
+Bouda,Fiend,shapechanger,Medium,tob
+Brachyura Shambler,Monstrosity,,Medium,tob2
+Brain Coral,Aberration,,Huge,tob3
+Brain Hood,Aberration,,Tiny,tob2
+Brimstone Locusthound,Monstrosity,,Medium,tob2
+Bronze Golem,Construct,,Large,cc
+Broodiken,Construct,,Tiny,tob
+Broodmother of Leng,Aberration,,Huge,tob2
+Brownie,Fey,,Tiny,tob3
+Brownie Beastrider,Fey,,Tiny,tob3
+Brownie Mystic,Fey,,Tiny,tob3
+Brumalek,Beast,,Small,tob3
+Bucca,Fey,,Tiny,tob
+Bugbear Champion,Humanoid,,medium,blackflag
+Bugbear Chief,Humanoid,,Medium,menagerie
+Bukavac,Monstrosity,,Large,tob
+Bulbous Violet,Plant,,Medium,tob2
+Bull,Beast,,Large,tob2
+Bunyip,Beast,,Huge,menagerie
+Buraq,Celestial,,Medium,tob
+Burrowling,Humanoid,burrowling,Small,tob
+Butatsch,Aberration,,Gargantuan,tob2
+Cackling Skeleton,Undead,,Medium,tob2
+Cactid,Plant,,Large,tob
+Cacus Giant,Giant,,Huge,cc
+Cadaver Sprite,Undead,,Tiny,tob2
+Caldera Kite,Monstrosity,,Large,tob3
+Caltrop Golem,Construct,,Medium,tob2
+Camazotz,Fiend,,Large,tob-2023
+Cambion,Fiend,,Medium,menagerie
+Cambium,Fiend,,Large,tob
+Capybear,Monstrosity,,Medium,tob3
+Carbuncle,Monstrosity,,Small,cc
+Caretaker Weevil,Beast,,Medium,tob3
+Carnivorous Ship,Monstrosity,shapechanger,Gargantuan,tob2
+Carnivorous Sod,Plant,,Medium,tob2
+Carrier Mosquito,Beast,,Large,tob2
+Carrion Beetle,Beast,,Large,tob
+Catamount,Monstrosity,,Large,tob3
+Catonoctrix,Aberration,,Large,tob3
+Cats of Ulthar,Beast,,Huge,cc
+Catscratch,Aberration,,Huge,tob2
+Catterball,Fey,,Small,tob3
+Cauldronborn,Construct,,Small,cc
+Caustic Charger,Monstrosity,,Huge,tob-2023
+Cave Bear,Beast,,Large,menagerie
+Cave Dragon Wyrmling,Dragon,,Medium,tob
+Cave Drake,Dragon,,Large,tob2
+Cave Giant,Giant,,Huge,cc
+Cave Giant Shaman,Giant,,Huge,tob2
+Cave Goat,Beast,,Small,tob2
+Cave Mimic,Monstrosity,,Gargantuan,tob3
+Cave Ogre,Giant,,Large,menagerie
+Cave Sovereign,Aberration,,Huge,tob3
+Cave Troll,Giant,,Large,menagerie
+Cavefish Zombie,Undead,,Medium,tob2
+Cavelight Moss,Plant,,Large,tob
+Centaur Chieftain,Monstrosity,,Large,cc
+Chained Angel,Celestial,,Medium,tob-2023
+Chameleon Hydra,Monstrosity,,Huge,tob2
+Champion Warrior,Humanoid,,Medium,menagerie
+Chamrosh,Celestial,,Medium,tob2
+Chaos Creeper,Plant,,Medium,tob3
+Chaos Raptor,Monstrosity,,Gargantuan,tob3
+Chaos-Spawn Goblin,Humanoid,goblinoid,Small,cc
+Chatterlome,Fiend,,Medium,tob2
+Chelicerae,Aberration,,Large,tob
+Chemosit,Fiend,,Medium,tob3
+Chernomoi,Fey,,Tiny,tob
+Cherufe,Elemental,,Huge,tob2
+Chieftain,Humanoid,,Small,tob-2023
+Child Of The Briar,Plant,,Tiny,tob
+Child of Yggdrasil,Aberration,,Large,cc
+Chill Haunt,Undead,,Medium,tob2
+"Chimera, Royal",Monstrosity,,Huge,tob3
+Chimeric Phantom,Undead,,Medium,tob2
+Chort Devil,Fiend,devil,Medium,tob
+Chroma Lizard,Beast,,Large,tob3
+Chronalmental,Elemental,,Large,tob
+Chronomatic Enhancer,Construct,,Large,tob2
+Chuhaister,Giant,,Large,cc
+Chupacabra,Monstrosity,,Small,cc
+Cikavak,Fey,,Tiny,tob
+Cipactli,Fiend,demon,Medium,cc
+Citrullus,Plant,,Medium,tob-2023
+City Watch Captain,Humanoid,any race,Medium,tob
+Clacking Skeleton,Undead,,Medium,cc
+Clay Guardian,Construct,,Large,menagerie
+Climbing Vine,Plant,,Medium,tob3
+Clockwork Abomination,Construct,devil,Large,tob
+Clockwork Archon,Construct,,Gargantuan,tob2
+Clockwork Armadillo,Construct,,Small,tob3
+Clockwork Assassin,Construct,,Medium,cc
+Clockwork Beetle,Construct,,Tiny,tob
+Clockwork Beetle Swarm,Construct,Swarm,Large,tob
+Clockwork Conductor,Construct,,Small,tob3
+Clockwork Hound,Construct,,Medium,tob
+Clockwork Huntsman,Construct,,Medium,tob
+Clockwork Leech,Construct,,Medium,tob2
+Clockwork Mantis,Construct,,Large,tob2
+Clockwork Myrmidon,Construct,,Large,tob
+Clockwork Pugilist,Construct,,Medium,tob3
+Clockwork Scorpion,Construct,,Large,tob3
+Clockwork Sentinel,Construct,,Medium,menagerie
+Clockwork Servant,Construct,,Medium,cc
+Clockwork Soldier,Construct,,Medium,cc
+Clockwork Tactician,Construct,,Medium,tob3
+Clockwork Tiger,Construct,,Large,tob2
+Clockwork Watchman,Construct,,Medium,tob
+Clockwork Weaving Spider,Construct,,Tiny,tob-2023
+Cloud Giant Noble,Giant,,Huge,menagerie
+Cloudhoof Assassin,Beast,,Medium,tob3
+Clurichaun,Fey,,Tiny,tob
+Coastline Reaper,Monstrosity,,Large,tob3
+Cobbleswarm,Monstrosity,Swarm,Medium,tob
+Colláis,Monstrosity,,Large,tob2
+Commoner Mob,Humanoid,,Huge,menagerie
+Compsognathus,Beast,,Tiny,tob2
+Conjoined Queen,Monstrosity,,Large,tob2
+Conniption Bug,Beast,,Small,tob3
+Copperkill Slime,Ooze,,Huge,tob3
+Coral Drake,Dragon,,Medium,tob
+Coralfish,Monstrosity,,Small,menagerie
+Corpse Mound,Undead,,Huge,tob
+Corpse Thief,Humanoid,,Medium,cc
+Corpse Worm,Monstrosity,,Large,tob2
+Corpselight Moth,Beast,,Large,tob3
+Corrupted Chieftain,Giant,,Large,tob-2023
+Corrupted Pixie,Fiend,,Tiny,tob2
+Corrupted Unicorn,Celestial,,Large,menagerie
+Corrupted Ushabti,Undead,,Medium,tob-2023
+Corrupting Ooze,Ooze,,Large,tob
+Cosmic Symphony,Celestial,,Large,tob3
+Cosmopolitan Alchemist,Humanoid,,Medium,menagerie
+Coven Green Hag,Fey,,Medium,menagerie
+Coven Night Hag,Fey,,Medium,menagerie
+Coven Sea Hag,Fey,,Medium,menagerie
+Coven Winter Hag,Fey,,Medium,menagerie
+"Crab, Duffel",Monstrosity,,Large,tob3
+"Crab, Giant",Beast,,medium,blackflag
+"Crab, Razorback",Beast,,Medium,tob3
+"Crab, Samurai",Beast,,Medium,tob3
+Crime Boss,Humanoid,,Medium,menagerie
+Crimson Drake,Dragon,,Tiny,tob
+Crimson Jelly,Ooze,,tiny,blackflag
+Crimson Mist,Undead,,Medium,cc
+Crimson Shambler,Plant,,Medium,tob2
+Crinaea,Fey,,Medium,tob2
+"Crocodile, Giant",Beast,,huge,blackflag
+Crocotta,Monstrosity,,Medium,tob2
+Crusher,Construct,,Large,menagerie
+Cryoceros,Monstrosity,,Large,tob2
+Crypt Spider,Beast,,Medium,cc
+Crystalline Devil,Fiend,devil,Medium,tob
+Crystalline Monolith,Aberration,,Huge,tob2
+Crystallite,Giant,,Large,tob3
+Cueyatl,Humanoid,,Small,cc
+Cueyatl Moon Priest,Humanoid,,Small,cc
+Cueyatl Sea Priest,Humanoid,,Small,cc
+Cueyatl Warchief,Humanoid,,Small,tob3
+Cueyatl Warrior,Humanoid,,Small,cc
+Culicoid,Fiend,demon,Large,tob2
+"Cultist, Fanatic",Humanoid,Any Lineage,medium,blackflag
+Cutthroat,Humanoid,,Medium,menagerie
+Cyclops,Giant,,Huge,menagerie
+Cyclops Myrmidon,Giant,,Huge,menagerie
+Cyonaxin,Celestial,,Medium,tob3
+Daeodon,Beast,,Large,tob3
+Dancing Foliage,Plant,,Medium,tob2
+Darakhul,Undead,,Medium,tob-2023
+Darakhul Captain,Undead,,Medium,tob2
+Darakhul High Priestess,Undead,,Medium,cc
+Darakhul Shadowmancer,Undead,,Medium,cc
+Darakhul Spy,Undead,,Medium,tob2
+Dark Eye,Humanoid,dark folk,Medium,cc
+Dark Father,Undead,,Large,cc
+Dark Servant,Humanoid,dark folk,Medium,cc
+Dark Voice,Humanoid,dark folk,Medium,cc
+Dau,Fey,,Small,tob
+Dawnfly,Beast,,Gargantuan,tob3
+"Dawnfly, Desolation Nymph",Beast,,Large,tob3
+De Ogen,Undead,,Medium,tob2
+Dead Mans Fingers,Plant,,Medium,menagerie
+Death Barque,Undead,,Gargantuan,tob2
+Death Butterfly Swarm,Beast,Swarm,Large,tob
+Death Knight,Undead,,medium,blackflag
+Death Shroud Golem,Construct,,Large,tob2
+Death Vulture,Monstrosity,,Large,tob2
+Death Worm,Monstrosity,,Small,tob3
+Deathcap Myconid,Plant,,Medium,tob
+Deathspeaker,Undead,,Medium,tob2
+Deathsworn Elf,Humanoid,elf,Medium,cc
+Deathweaver,Monstrosity,,Huge,tob2
+Deathwisp,Undead,,Medium,tob
+Deep Drake,Dragon,,Large,tob
+Deep Dwarf Soldier,Humanoid,,Medium,menagerie
+Deep Gnome,Humanoid,,small,blackflag
+Deep Gnome Scout,Humanoid,,Medium,menagerie
+Deep One,Humanoid,,Medium,tob
+Deep One Archimandrite,Humanoid,,Large,tob
+Deep One Hybrid Priest,Humanoid,,Medium,tob
+Deep One Priest,Humanoid,,Medium,tob-2023
+Deep Troll,Giant,,Large,tob2
+Degenerate Titan,Giant,,Huge,tob
+Demilich,Undead,,Tiny,menagerie
+Demilich Mastermind,Undead,,Tiny,menagerie
+"Demon, Balbazu",Fiend,,Tiny,tob3
+"Demon, Inciter",Fiend,,Medium,tob3
+"Demon, Kogukhpak",Fiend,,Huge,tob3
+"Demon, Leech",Fiend,,Large,tob3
+"Demon, Maha",Fiend,,Medium,tob3
+"Demon, Vetala",Fiend,,Medium,tob3
+Derendian Moth Abomination,Monstrosity,,Huge,tob2
+Derro Explorer,Humanoid,derro,Small,tob2
+Derro Fetal Savant,Humanoid,,Tiny,tob
+Derro Guard,Humanoid,derro,Small,tob2
+Derro Shadow Antipaladin,Humanoid,derro,Small,tob
+Derro Shadowseeker,Humanoid,derro,Small,tob2
+"Derro, Abysswalker",Humanoid,,Small,tob3
+"Derro, Hellforged",Humanoid,,Small,tob3
+"Derro, Voidwarped",Humanoid,,Small,tob3
+Desert Giant,Giant,,Huge,tob
+Desert Slime,Ooze,,Large,tob3
+Desert Troll,Giant,,Large,cc
+Despair And Anger,Celestial,,Large,tob3
+Destroyer,Humanoid,satarre,Medium,tob2
+Devil Bough,Fiend,,Huge,cc
+Devil Shark,Monstrosity,,Gargantuan,cc
+"Devil, Devilflame Juggler",Fiend,,Large,tob3
+"Devil, Infernal Tutor",Fiend,,Medium,tob3
+"Devil, Infernal Tutor, Lesser",Fiend,,Medium,tob3
+"Devil, Maelstrom",Fiend,,Large,tob3
+"Devil, Moldering",Fiend,,Small,tob3
+"Devil, Rimepacted",Fiend,,Medium,tob3
+Devilbound Gnome,Humanoid,,Small,tob-2023
+Devilbound Gnomish Prince,Humanoid,gnome,Small,tob
+Devouring Angel,Aberration,,Large,tob3
+Dhampir,Humanoid,dhampir,Medium,cc
+Dhampir Commander,Humanoid,dhampir,Medium,cc
+Dimensional Shambler,Aberration,,Large,tob2
+Diminution Drake,Dragon,,Medium,tob2
+"Dinosaur, Guardian Archaeopteryx",Beast,,Small,tob3
+"Dinosaur, Jeholopterus",Beast,,Small,tob3
+"Dinosaur, Razorfeather Raptor",Monstrosity,,Medium,tob3
+"Dinosaur, Therizinosaurus",Beast,,Huge,tob3
+"Dinosaur, Thundercall Hadrosaur",Monstrosity,,Huge,tob3
+Diomedian Horse,Beast,,Large,tob3
+Diplodocus,Beast,,Gargantuan,menagerie
+Dipsa,Ooze,,Tiny,tob
+Dire Centipede,Beast,,Large,menagerie
+Dire Lionfish,Beast,,Large,tob3
+Dire Owlbear,Monstrosity,,Large,tob3
+Dire Pangolin,Beast,,Large,tob3
+Dire Tyrannosaurus Rex,Beast,,Huge,menagerie
+Dire Wildebeest,Beast,,Large,tob3
+Diseased Giant Rat,Beast,,Small,menagerie
+Dissimortuum,Undead,,Medium,tob
+Div,Elemental,,Small,tob3
+Divi,Elemental,,Large,menagerie
+Divi Noble,Elemental,,Large,menagerie
+Diving Gel,Ooze,,Tiny,tob3
+Djinni Noble,Elemental,,Large,menagerie
+Dogmole,Beast,,Medium,tob
+Dogmole Juggernaut,Monstrosity,,Large,tob
+Dokkaebi,Fey,,Medium,tob3
+Domovoi,Fey,,Medium,tob
+Doom Creeper,Plant,,Small,tob3
+Doom Golem,Construct,,Large,cc
+Doppelixir,Ooze,,Tiny,tob3
+Doppelrat,Monstrosity,,Tiny,tob
+Dorreq,Aberration,,Medium,tob
+Dracotaur,Dragon,,Large,cc
+Dragon Cultist,Humanoid,,Medium,menagerie
+Dragon Eel,Dragon,,Huge,tob
+"Dragon, Prismatic Adult",Dragon,,Huge,tob3
+"Dragon, Prismatic Ancient",Dragon,,Gargantuan,tob3
+"Dragon, Prismatic Wyrmling",Dragon,,Medium,tob3
+"Dragon, Prismatic Young",Dragon,,Large,tob3
+"Dragon, Sand Adult",Dragon,,Huge,tob3
+"Dragon, Sand Ancient",Dragon,,Gargantuan,tob3
+"Dragon, Sand Wyrmling",Dragon,,Medium,tob3
+"Dragon, Sand Young",Dragon,,Large,tob3
+Dragonbound Warrior,Humanoid,,Medium,menagerie
+"Dragonette, Barnyard",Dragon,,Tiny,tob3
+"Dragonette, Sedge",Dragon,,Tiny,tob3
+"Dragonette, Shovel",Dragon,,Tiny,tob3
+Dragonflesh Golem,Construct,,Large,tob2
+Dragonleaf Tree,Plant,,Large,tob
+Drainpipe Gargoyle,Elemental,,Medium,menagerie
+"Drake, Bakery",Dragon,,Small,tob3
+"Drake, Cactus",Dragon,,Medium,tob3
+"Drake, Ethereal",Dragon,,Large,tob3
+"Drake, Reef",Dragon,,Huge,tob3
+"Drake, Riptide",Dragon,,Large,tob3
+"Drake, Shepherd",Dragon,,Medium,tob3
+"Drake, Vapor",Dragon,,Large,tob3
+"Drake, Venom",Dragon,,Large,tob3
+Drakon,Beast,,Large,tob
+Dread Examiner,Aberration,,Large,tob3
+Dread Knight,Undead,,Medium,menagerie
+Dread Knight Champion,Undead,,Medium,menagerie
+Dread Troll,Giant,,Large,menagerie
+Dread Walker Excavator,Construct,,Large,tob2
+Dream Eater,Fiend,,Medium,tob
+Dream Squire,Fey,,Medium,cc
+Dream Wraith,Undead,,Medium,cc
+Drop Bear,Beast,,Large,menagerie
+Droth,Aberration,shoth,Huge,cc
+Drowned Maiden,Undead,,Medium,tob
+Drudge Pitcher,Plant,,Huge,tob3
+Dubius,Fiend,,Small,tob3
+Duelist,Humanoid,,Medium,menagerie
+Dullahan,Fey,,Large,tob
+Dune Mimic,Monstrosity,shapechanger,Huge,tob
+Duskthorn Dryad,Fey,,Medium,tob
+Dust Goblin,Humanoid,goblinoid,Small,tob
+Dust Goblin Chieftain,Humanoid,goblinoid,Small,cc
+Dust Grazer,Aberration,,Large,tob3
+Dvarapala,Giant,,Huge,cc
+"Dwarf, Angler",Humanoid,,Medium,tob3
+"Dwarf, Firecracker",Humanoid,,Medium,tob3
+"Dwarf, Pike Guard",Humanoid,,Medium,tob3
+"Dwarf, Pike Guard Captain",Humanoid,,Medium,tob3
+Dwarven Ringmage,Humanoid,dwarf,Medium,tob
+"Eagle, Giant",Beast,,large,blackflag
+Eala,Monstrosity,,Small,tob
+Earth Dragon Wyrmling,Dragon,,Medium,menagerie
+Eater Of Dust (Yakat-Shi),Aberration,,Medium,tob
+Eater of Dust,Aberration,,Medium,tob-2023
+Echo,Fiend,demon,Medium,cc
+Ecstatic Bloom,Celestial,,Huge,cc
+Edimmu,Undead,,Medium,tob
+Edjet,Humanoid,dragonborn,Medium,cc
+Edjet Initiate,Humanoid,dragonborn,Medium,tob2
+Eel Hound,Fey,,Medium,tob
+Efreeti Noble,Elemental,,Large,menagerie
+Egret Harpy,Monstrosity,,Medium,tob2
+Einherjar,Humanoid,,Medium,tob
+Elder Black Pudding,Ooze,,Huge,menagerie
+Elder Ghost Boar,Monstrosity,,Huge,cc
+Elder Shadow Drake,Dragon,,Large,tob
+Elder Vampire,Undead,,Medium,menagerie
+Eldritch Ooze,Ooze,,Large,tob2
+Eleinomae,Fey,,Medium,tob
+Elemental Locus,Elemental,,Gargantuan,tob
+"Elemental, Permafrost",Elemental,,Large,tob3
+"Elemental, Rockslide",Elemental,,Large,tob3
+Elementalist,Humanoid,dragonborn,Medium,cc
+"Elf, Shadow Fey Executioner",Humanoid,,Medium,tob3
+Elite Kobold,Humanoid,kobold,Small,cc
+"Elk, Giant",Beast,,huge,blackflag
+Elophar,Undead,,Large,cc
+Elvish Veteran Archer,Humanoid,elf,Medium,tob
+Ember Glider,Monstrosity,,Medium,tob3
+Emerald Dragon Wyrmling,Dragon,,Medium,menagerie
+Emerald Eye,Construct,,Tiny,tob
+Emerald Order Cult Leader,Humanoid,any race,Medium,tob
+Emperor’s Hyena,Undead,,Medium,tob2
+Empty Cloak,Construct,,Medium,tob
+Empusa,Monstrosity,shapechanger,Medium,tob2
+Empyrean,Celestial,,Gargantuan,menagerie
+Enchanter,Humanoid,elf,Medium,cc
+Enchantress,Humanoid,,Medium,tob-2023
+Eonic Drifter,Humanoid,human,Medium,tob
+Eonic Savant,Humanoid,human,Medium,tob2
+Equitox,Fiend,,Large,tob3
+Erina,Humanoid,,Small,tob-2023
+Erina Defender,Humanoid,erina,Small,tob
+Erina Scrounger,Humanoid,erina,Small,tob
+Erina Tussler,Humanoid,,Small,tob3
+"Ettin, Kobold",Giant,,Medium,tob3
+Execrable Shrub,Fiend,,Medium,cc
+Exploding Toad,Monstrosity,,Tiny,cc
+Eye Golem,Construct,,Large,tob
+Eye of the Gods,Celestial,,Small,cc
+Fabricator,Construct,,Large,tob2
+Faceless Wanderer,Aberration,,Medium,tob2
+Faerie Dragon,Dragon,,Tiny,menagerie
+Faerie Dragon Familiar,Dragon,,Tiny,menagerie
+Faerie Eater Troll,Giant,,Large,menagerie
+Faerie Noble,Fey,,Medium,menagerie
+Fallen Deva,Celestial,,Medium,menagerie
+Fallen Planetar,Celestial,,Large,menagerie
+Fallen Solar,Celestial,,Large,menagerie
+Falsifier Fog,Undead,,Huge,tob2
+Fane Spirit,Undead,,Medium,tob2
+Fang of the Great Wolf,Monstrosity,,Large,cc
+Far Darrig,Fey,,Small,tob
+Far Dorocha,Fey,,Medium,tob2
+Far Wanderer,Aberration,,Medium,cc
+Fate Eater,Aberration,,Medium,tob
+Faux-Garou,Construct,,Medium,tob3
+Fear Liath,Undead,,Large,cc
+Fear Smith,Fey,,Medium,tob
+Felid Dragon,Dragon,,Huge,tob2
+Fell Nightmare,Fiend,,Large,menagerie
+Fellforged,Construct,,Medium,tob
+Fennec Fox,Beast,,Tiny,tob2
+Feral Hunter,Fey,,medium,blackflag
+Fetal Savant,Humanoid,,Tiny,tob-2023
+Fext,Undead,,Medium,tob
+Fey Drake,Dragon,,Small,cc
+Fey Knight,Fey,,Medium,menagerie
+Fey Revenant,Fey,,Large,tob2
+Feyward Tree,Construct,,Huge,tob
+Fidele Angel,Celestial,,Medium,tob
+Fierstjerren,Undead,,Medium,cc
+Fire Dancer Swarm,Elemental,Swarm,Medium,tob
+Fire Giant War Priest,Giant,,Huge,menagerie
+Fire Imp,Fiend,devil,Tiny,cc
+Fire-Infused Water Elemental,Elemental,,Huge,tob2
+Firebird,Celestial,,Small,tob
+Firegeist,Elemental,,Small,tob
+Firetamer,Humanoid,any race,Medium,taldorei
+Flab Giant,Giant,,Large,tob
+Flame Dragon Wyrmling,Dragon,,Medium,tob
+Flame Eater Swarm,Beast,,Medium,cc
+Flame-Scourged Scion,Aberration,,Huge,cc
+Flayed Wraith,Undead,,Medium,tob2
+Flesh Guardian,Construct,,Medium,menagerie
+Flesh Reaver,Undead,,Medium,cc
+Fleshdreg,Plant,,Huge,tob2
+Fleshpod Hornet,Beast,,Large,cc
+Fleshspurned,Undead,,Medium,tob2
+Flinderbeast,Fey,,small,blackflag
+Flithidir,Fey,shapechanger,Small,tob2
+Flumph,Aberration,,Small,menagerie
+Flutterflesh,Undead,,Large,tob
+Flying Lion,Monstrosity,,Large,menagerie
+Flying Polyp,Aberration,,Huge,cc
+Folk Of Leng,Humanoid,,Medium,tob
+Fomorian,Fey,,Huge,menagerie
+Forest Drake,Dragon,,Small,cc
+Forest Emperor,Aberration,,Huge,tob2
+Forest Falcon,Beast,,Medium,tob2
+Forest Gnome Illusionist,Humanoid,,Medium,menagerie
+Forest Gnome Scout,Humanoid,,Medium,menagerie
+Forest Hunter,Humanoid,,Medium,tob-2023
+Forest Marauder,Giant,,Large,tob
+Forgotten God,Celestial,,Large,menagerie
+Forgotten Regent,Undead,,Medium,tob3
+Foxfire Ooze,Ooze,,Large,cc
+Foxin,Fey,,Small,cc
+Fractal Golem,Construct,,Large,cc
+Fragrant One,Fey,,Small,tob2
+Fragrite,Elemental,shapechanger,Medium,cc
+Fraughashar,Fey,,Small,tob
+"Frog, Giant",Beast,,medium,blackflag
+"Frog, Giant Poisonous",Beast,,large,blackflag
+Frost Giant Jarl,Giant,,Huge,menagerie
+Frost Mole,Beast,,Small,tob2
+Frostjack,Fey,,Medium,tob3
+Frostveil,Plant,,Medium,tob
+Fulad-Zereh,Fiend,demon,Huge,cc
+Fulminar,Elemental,,Large,cc
+"Fungi, Duskwilt",Plant,,Small,tob3
+"Fungi, Mulcher",Plant,,Gargantuan,tob3
+"Fungi, Mush Marcher",Plant,,Large,tob3
+"Fungi, Void Fungus",Plant,,Medium,tob3
+Gaki,Undead,,Medium,cc
+Galidroo,Monstrosity,,Huge,tob2
+Gargoctopus,Monstrosity,,Large,cc
+Garlicle,Plant,,Small,tob2
+Garmvvolf,Monstrosity,,Huge,tob3
+Garroter Crab,Beast,,Tiny,tob
+Gaunt One,Aberration,,Medium,tob2
+Gbahali,Beast,,Huge,tob-2023
+Gbahali (Postosuchus),Beast,,Huge,tob
+Gear Spider,Construct,,Tiny,menagerie
+Gearforged Templar,Humanoid,gearforged,Medium,tob
+Gearmass,Ooze,,Large,tob3
+Gelatinous Wall,Ooze,,Huge,menagerie
+Gerridae,Fey,,Large,tob
+Ghast of Leng,Aberration,,Large,cc
+Ghillie Dubh,Celestial,,Medium,tob2
+Ghost Boar,Monstrosity,,Large,cc
+Ghost Dragon,Undead,,Large,cc
+Ghost Dwarf,Undead,,Medium,cc
+Ghost Knight,Undead,,Medium,tob
+Ghost Knight Templar,Undead,,Medium,tob3
+Ghostwalk Spider,Monstrosity,,Large,tob
+Ghoul Bat,Undead,,Small,tob2
+"Ghoul, Darakhul",Undead,,Medium,tob
+"Ghoul, Imperial",Undead,,Medium,tob
+"Ghoul, Iron",Undead,,Medium,tob
+Ghoulsteed,Undead,,Large,cc
+Ghul,Undead,,Medium,tob2
+Giant Air Elemental,Elemental,,Huge,menagerie
+Giant Albino Bat,Monstrosity,,Huge,cc
+Giant Ant,Beast,,Large,tob
+Giant Ant Queen,Beast,,Large,tob
+Giant Armadillo,Beast,,Small,tob2
+Giant Bombardier Beetle,Beast,,Medium,tob2
+Giant Earth Elemental,Elemental,,Large,menagerie
+Giant Fire Elemental,Elemental,,Huge,menagerie
+Giant Flea,Beast,,Small,tob3
+Giant Flea Swarm,Beast,,Medium,tob3
+Giant Frilled Lizard,Beast,,Large,tob2
+Giant Grick,Monstrosity,,Medium,menagerie
+Giant Honey Bee,Beast,,Small,tob2
+Giant Husk,Undead,,Huge,tob2
+Giant Lanternfish,Monstrosity,,Large,menagerie
+Giant Leech,Beast,,Small,tob2
+Giant Mantis Shrimp,Beast,,Large,tob3
+Giant Mole Lizard,Beast,,Large,tob3
+Giant Mongoose,Beast,,Medium,tob2
+Giant Moth,Beast,,Small,cc
+Giant Pufferfish,Beast,,Small,tob3
+Giant Seahorse,Beast,,Large,menagerie
+Giant Shark Bowl,Ooze,,Huge,cc
+Giant Sloth,Beast,,Large,cc
+Giant Snow Beetle,Beast,,Large,tob2
+Giant Vampire Bat,Beast,,Large,cc
+Giant Walking Stick,Beast,,Large,tob3
+Giant Water Elemental,Elemental,,Huge,menagerie
+Giant Water Scorpion,Beast,,Large,tob2
+"Giant, Firestorm",Giant,,Huge,tob3
+"Giant, Hellfire",Giant,,Huge,tob3
+"Giant, Lantern",Giant,,Huge,tob3
+"Giant, Shire",Giant,,Huge,tob3
+"Giant, Thursir Armorer",Giant,,Large,tob3
+"Giant, Thursir Hearth Priestess",Giant,,Large,tob3
+Gigantura,Monstrosity,,Gargantuan,tob3
+Gilded Devil,Fiend,devil,Medium,tob
+Glacial Corrupter,Undead,,Medium,tob2
+Glacial Crawler,Aberration,,Huge,tob3
+Glacier Behemoth,Beast,,Huge,tob2
+Glass Gator,Beast,,Large,tob
+Glass Golem,Construct,,Small,cc
+Gloomflower,Plant,,Tiny,cc
+Gnarljak,Construct,,Small,tob
+Gnoll Demonfang,Humanoid,,Medium,menagerie
+Gnoll Havoc Runner,Humanoid,gnoll,Medium,tob
+Gnoll Pack Leader,Humanoid,,Medium,menagerie
+Gnoll Slaver,Humanoid,gnoll,Medium,cc
+Gnyan,Elemental,,Large,tob3
+"Goat, Giant",Beast,,large,blackflag
+Goat-Man,Monstrosity,,Medium,tob
+Goblin Alchemist,Humanoid,,Small,menagerie
+Goblin Boss,Humanoid,,Small,menagerie
+Goblin Captain,Humanoid,,small,blackflag
+Goblin Dreadnought,Humanoid,,Small,menagerie
+Goblin Musketeer,Humanoid,,Small,menagerie
+Goblin Shieldbearer,Humanoid,,Small,menagerie
+Goblin Siege Engine,Construct,,Huge,tob3
+Goblin Skulker,Humanoid,,Small,menagerie
+Goblin Warlock,Humanoid,,Small,menagerie
+Godslayer,Construct,,Huge,tob3
+"Golem, Barnyard",Construct,,Medium,tob3
+"Golem, Chain",Construct,,Large,tob3
+"Golem, Ice",Construct,,Large,tob3
+"Golem, Origami",Construct,,Large,tob3
+"Golem, Tar",Construct,,Medium,tob3
+Goliath Longlegs,Monstrosity,,Gargantuan,cc
+Golmana,Fiend,Demon,medium,blackflag
+Gorao-Ka,Fey,kami,Tiny,tob2
+Goreling,Undead,,Small,cc
+Graknork,Monstrosity,,Gargantuan,tob2
+Grave Behemoth,Undead,,Huge,cc
+Graveyard Dragon,Undead,,Large,tob2
+Gray Orc,Humanoid,orc,Medium,tob2
+Gray Thirster,Undead,,Medium,tob
+Great Gray Owl,Beast,,Small,tob2
+Great Mandrake,Plant,,Tiny,cc
+Great Wyrm Black Dragon,Dragon,,Gargantuan,menagerie
+Great Wyrm Blue Dragon,Dragon,,Gargantuan,menagerie
+Great Wyrm Gold Dragon,Dragon,,Gargantuan,menagerie
+Great Wyrm Green Dragon,Dragon,,Gargantuan,menagerie
+Great Wyrm Red Dragon,Dragon,,Gargantuan,menagerie
+Great Wyrm White Dragon,Dragon,,Gargantuan,menagerie
+Greater Death Butterfly Swarm,Beast,Swarm,Huge,tob
+Greater Ghast of Leng,Aberration,,Large,tob2
+Greater Lunarchidna,Aberration,,Medium,tob2
+Greater Rakshasa,Fiend,,Medium,cc
+Greater Scrag,Monstrosity,,Large,cc
+Greater Sphinx,Monstrosity,,Huge,menagerie
+Greed Swarm,Construct,Swarm,Medium,tob2
+Green Abyss Orc,Humanoid,orc,Medium,cc
+Green Knight of the Woods,Fey,,Medium,cc
+"Gremlin, Bilge",Fey,,Tiny,tob3
+"Gremlin, Bilge Bosun",Fey,,Small,tob3
+"Gremlin, Rum Story Keeper",Fey,,Tiny,tob3
+Greyfur,Humanoid,,Small,tob-2023
+Grim Jester,Undead,,Medium,tob
+Grimalkin,Monstrosity,,Medium,menagerie
+Grimlock Technical,Humanoid,,Medium,menagerie
+Grimmlet,Monstrosity,,Tiny,tob2
+Grimmlet Swarm,Monstrosity,Swarm,Large,tob2
+Grindylow,Aberration,,Medium,cc
+Grivid,Aberration,,Large,tob3
+Grolar Bear,Beast,,Large,tob3
+Grolar Bear Alpha,Monstrosity,,Large,tob3
+Grove Bear,Beast,,Medium,tob2
+Guard Squad,Humanoid,,Large,menagerie
+Guardian,Humanoid,,Large,tob-2023
+Gug,Giant,,Huge,tob
+Gugalanna,Celestial,,Huge,cc
+Gullkin,Humanoid,,Medium,tob3
+Gullkin Hunter,Humanoid,,Medium,tob3
+Gulon,Monstrosity,,Large,cc
+Gulper Behemoth,Monstrosity,,Gargantuan,tob2
+Gumienniki,Fiend,shapechanger,Small,cc
+Gypsosphinx,Monstrosity,,Large,tob
+Haakjir,Monstrosity,,Medium,tob3
+"Hag, Brine",Fey,,Medium,tob3
+"Hag, Floe",Fey,,Medium,tob3
+"Hag, Pesta",Fey,,Medium,tob3
+"Hag, Wood",Fey,,Medium,tob3
+Hair Golem,Construct,,Small,cc
+Haleshi,Fey,,Large,tob2
+Half-Shadow Dragon Assassin,Humanoid,,Medium,menagerie
+Hallowed Reed,Celestial,,Medium,cc
+Hantu Penanggal,Fiend,,Medium,tob2
+Harbinger of Wrath,Construct,,Gargantuan,tob2
+Harefolk,Humanoid,harefolk,Small,tob2
+"Harpy, Plague",Monstrosity,,Medium,tob3
+Harvest Horse,Construct,,Large,tob3
+Haugbui,Undead,,Medium,tob
+Haunted Giant,Giant,,Huge,cc
+"Hawk, Blood",Beast,,small,blackflag
+Heavy Cavalry,Humanoid,dragonborn,Medium,cc
+Hebi-Doku,Fey,kami,Medium,tob2
+Heggarna,Aberration,,Tiny,tob2
+Helashruu,Aberration,,Huge,tob2
+Herald Of Blood,Fiend,,Huge,tob
+Herald Of Darkness,Fiend,,Large,tob
+Herald of Slaughter,Fiend,,Large,tob2
+Herald of the Void,Fiend,,Large,tob2
+Herd Skulker,Monstrosity,,Medium,tob3
+Hierophant Lich,Undead,,Medium,cc
+High Elf Noble,Humanoid,,Medium,menagerie
+High Priest,Humanoid,,Medium,menagerie
+Hill Dwarf Wrestler,Humanoid,,Medium,menagerie
+Hill Giant Chief,Giant,,Huge,menagerie
+Hinderling,Fey,,Small,tob3
+Hinn,Elemental,Outsider,large,blackflag
+Hippocampus,Beast,,large,blackflag
+Hippopotamus,Beast,,Large,tob3
+"Hippopotamus, Sacred",Celestial,,Huge,tob3
+Hirudine Stalker,Monstrosity,,Medium,tob3
+Hivebound,Monstrosity,,small,blackflag
+Hoard Drake,Dragon,,Large,tob2
+Hoard Golem,Construct,,Huge,tob
+Hoarfrost Drake,Dragon,,Medium,tob2
+Hobgoblin Captain,Humanoid,,Medium,menagerie
+Hobgoblin Commander,Humanoid,,medium,blackflag
+Hobgoblin Warlord,Humanoid,,Medium,menagerie
+Hodag,Beast,,Large,tob2
+Holler Spider,Beast,,Tiny,tob2
+Holy Knight,Humanoid,,Medium,menagerie
+Hongaek,Elemental,,Large,tob2
+Hooden Horse,Undead,,Medium,tob2
+Horakh,Monstrosity,,Medium,tob
+Horde Demon,Fiend,,Medium,menagerie
+Horde Demon Band,Fiend,,Large,menagerie
+Horde of Shadows,Undead,,Large,menagerie
+Horned Serpent,Monstrosity,,Large,cc
+Horned Tauric,Fey,,Large,menagerie
+"Horse, Draft",Beast,,large,blackflag
+"Horse, Riding",Beast,,large,blackflag
+"Horse, War",Beast,,large,blackflag
+Hound Guardian,Construct,,Medium,menagerie
+Hound Of The Night,Monstrosity,,Large,tob
+Hound of Tindalos,Aberration,,Medium,cc
+Howler Baboon,Beast,,Medium,tob2
+Howler Of The Hill,Aberration,,Large,tob3
+Hraesvelgr,Giant,,Huge,tob-2023
+Hraesvelgr The Corpse Swallower,Giant,shapechanger,Huge,tob
+Huecambra,Monstrosity,,Large,tob2
+Huli Jing,Fey,shapechanger,Medium,tob2
+Hulking Whelp,Fey,shapechanger,Small,tob
+Hundun,Celestial,,Large,tob
+Husk Demon,Fiend,Demon,medium,blackflag
+Hvalfiskr,Giant,,Huge,tob3
+Hverhuldra,Fey,,Small,tob2
+"Hyena, Giant",Beast,,large,blackflag
+Ia'affrat,Elemental,Swarm,Large,tob
+Ia’Affrat,Swarm,,Large,tob-2023
+Ibexian,Fiend,,Large,tob3
+Ice Bogie,Fey,,Small,tob2
+Ice Elemental,Elemental,,Large,tob2
+Ice Maiden,Fey,,Medium,tob
+Ice Urchin,Monstrosity,,Large,tob3
+Ice Willow,Plant,,Large,tob3
+Ice Worm,Monstrosity,,Gargantuan,menagerie
+Iceworm,Monstrosity,,Small,tob3
+Ichneumon,Monstrosity,,Large,cc
+Ichor Ooze,Ooze,,Medium,tob2
+Idolic Deity,Construct,,Small,tob
+Ijiraq,Fey,,Medium,cc
+Ikuchi,Elemental,,Gargantuan,tob2
+"Illhveli, Kembingur",Monstrosity,,Gargantuan,tob2
+"Illhveli, Nauthveli",Monstrosity,,Gargantuan,tob2
+Imp Familiar,Fiend,,Tiny,menagerie
+Imperator,Monstrosity,,Huge,tob3
+"Imperator, Penguin Swarm",Beast,Swarm,Huge,tob3
+Imperial Dragon Wyrmling,Dragon,,Medium,tob2
+Imperial Ghoul,Undead,,Medium,tob-2023
+Imy-Ut Ushabti,Monstrosity,,Medium,tob
+Incandescent One,Celestial,,Medium,tob3
+Incarnate Gloom,Undead,,Gargantuan,tob2
+Incinis,Elemental,,Large,cc
+Infernal Centaur,Fiend,,Medium,tob2
+Infernal Knight,Fiend,devil,Medium,cc
+Infernal Swarm,Fiend,Swarm of Devils,Huge,tob2
+Initiate of the Elder Elementals,Humanoid,kobold,Small,tob2
+Ink Devil,Fiend,devil,Small,tob
+Ink Guardian,Ooze,,Large,cc
+Inkling,Construct,,Tiny,cc
+Insatiable Brood,Swarm,,medium,blackflag
+"Insect, Giant Centipede",Beast,,small,blackflag
+"Insect, Giant Fire Beetle",Beast,,small,blackflag
+"Insect, Giant Scorpion",Beast,,large,blackflag
+"Insect, Giant Wasp",Beast,,medium,blackflag
+"Insect, Scorpion",Beast,,tiny,blackflag
+"Insect, Swarm of Insects",Swarm,,medium,blackflag
+Intellect Devourer,Aberration,,Tiny,menagerie
+Ion Slime,Ooze,,Small,tob3
+Irid,Celestial,,Tiny,tob2
+Iron Ghoul,Undead,,Medium,tob-2023
+Iron Guardian,Construct,,Large,menagerie
+Iron Sphere,Construct,,Small,cc
+Isonade,Monstrosity,,Gargantuan,tob
+J'ba Fofi Spider,Beast,,Large,tob
+Jaanavar Jal,Monstrosity,,Huge,cc
+Jack of Strings,Fey,,Medium,tob2
+Jackalope,Beast,,Tiny,menagerie
+Jackalwere,Fiend,,Medium,menagerie
+Jackalwere Pack Leader,Fiend,,Medium,menagerie
+Jaculus,Dragon,,Small,tob
+Jiangshi,Undead,,Medium,cc
+Jinmenju,Plant,,Huge,cc
+Jinnborn Air Pirate,Humanoid,,Medium,tob3
+Jotun,Giant,,Gargantuan,tob-2023
+Jotun Giant,Giant,,Gargantuan,tob
+Jubjub Bird,Beast,,Large,tob3
+Juniper Sheriff,Fey,,Small,tob3
+Junk Shaman,Humanoid,kobold,Small,cc
+J’ba Fofi Spider,Beast,,Large,tob-2023
+Kachlian,Aberration,,Huge,tob2
+Kalke,Fiend,,Small,tob
+Kallikantzaros,Fey,,Small,cc
+Kamaitachi,Monstrosity,shapechanger,Small,tob2
+Kapi,Humanoid,simian,Medium,cc
+Kappa,Fey,,Small,cc
+Karakura,Fiend,shapechanger,Medium,cc
+Karkadann,Monstrosity,,Huge,tob3
+Kaveph,Aberration,,Huge,tob2
+Kech,Humanoid,,Medium,menagerie
+Keelbreaker Crab,Monstrosity,,Huge,tob2
+Keg Golem,Construct,,Medium,cc
+Kelp Drake,Dragon,,Medium,tob2
+Kelp Eel,Plant,,Huge,tob2
+Keyhole Dragonette,Dragon,,Tiny,tob2
+Kezai,Monstrosity,,Medium,tob2
+Khalkos,Aberration,,Medium,menagerie
+Khalkos Spawn,Aberration,,Tiny,menagerie
+Khamaseen,Elemental,,Tiny,tob3
+Khargi,Fiend,,Huge,tob3
+Khodumodumo,Monstrosity,,Gargantuan,tob2
+Kikimora,Fey,,Medium,tob
+King Fomor,Celestial,,Gargantuan,menagerie
+King Kobold,Humanoid,kobold,Small,cc
+Kinnara,Celestial,,Medium,cc
+Kirikari,Monstrosity,,Huge,tob2
+Kishi,Fiend,,Medium,tob-2023
+Kishi Demon,Fiend,demon,Medium,tob
+Kitsune,Fey,shapechanger,Small,cc
+Knight Ab-errant,Humanoid,,Large,tob2
+Knight Captain,Humanoid,,Medium,menagerie
+Knight of the Road,Humanoid,elf,Medium,cc
+Kobold Alchemist,Humanoid,kobold,Small,tob
+Kobold Broodguard,Humanoid,,Small,menagerie
+Kobold Broodguard Dragon Servitor,Humanoid,,Small,menagerie
+Kobold Chieftain,Humanoid,kobold,Small,tob
+Kobold Dragon Servitor,Humanoid,,Small,menagerie
+Kobold Sorcerer,Humanoid,,Small,menagerie
+Kobold Sorcerer Dragon Servitor,Humanoid,,Small,menagerie
+Kobold Spellclerk,Humanoid,kobold,Small,tob2
+Kobold Swiftblade,Humanoid,,small,blackflag
+Kobold Trapsmith,Humanoid,,Small,tob
+Kobold War Machine,Construct,,Large,tob2
+Kobold Witch,Humanoid,,small,blackflag
+"Kobold, Drake Rider",Humanoid,,Small,tob3
+"Kobold, Empyrean",Celestial,,Small,tob3
+"Kobold, Ghost Hunter",Humanoid,,Small,tob3
+"Kobold, Leviathan Hunter",Humanoid,,Medium,tob3
+"Kobold, Planes Hunter",Humanoid,,Small,tob3
+"Kobold, Sapper",Humanoid,,Small,tob3
+Kongamato,Beast,,Large,tob
+Koralk,Fiend,,Large,tob-2023
+Koralk (Harvester Devil),Fiend,devil,Large,tob
+Korrigan,Fey,,Small,cc
+Koschei,Fiend,,Medium,tob
+Kot Bayun,Monstrosity,,Medium,tob
+Krake Spawn,Monstrosity,,Huge,tob
+Kryt,Humanoid,kryt,Medium,cc
+Kuunganisha,Fiend,,Small,cc
+Külmking,Undead,,Large,cc
+Labyrinth Keeper,Monstrosity,,Large,cc
+Lacedon,Undead,,Medium,menagerie
+Lady in White,Undead,,Medium,cc
+Laestrigonian Giant,Giant,,Large,cc
+Lake Troll,Giant,,Large,tob
+Lakescourge Lotus,Undead,,Medium,tob3
+Lamassu,Celestial,,Large,cc
+Lambent Witchfyre,Aberration,,Large,tob2
+Lantern Beetle,Beast,,Tiny,tob2
+Lantern Dragonette,Dragon,,Tiny,tob
+Lantern Hagfish,Aberration,,small,blackflag
+Lava Keeper,Elemental,,Huge,tob2
+Lazavik,Fey,,Tiny,tob2
+Leashed Lesion,Aberration,,Large,tob3
+Leech Swarm,Beast,,Medium,tob2
+Lemure Band,Fiend,,Large,menagerie
+Lemurfolk,Humanoid,lemurfolk,Small,tob
+Lemurfolk Greyfur,Humanoid,lemurfolk,Small,tob
+Leonino,Beast,,Tiny,cc
+Leshy,Monstrosity,,Medium,tob
+Lesser Lunarchidna,Aberration,,Medium,tob2
+Lesser Scrag,Monstrosity,,Medium,cc
+Ley Wanderer,Aberration,,Huge,tob3
+Library Automaton,Construct,,Small,tob
+Lich Hound,Undead,,Medium,tob
+Life Broker,Fey,,Medium,tob3
+Light Cavalry,Humanoid,dragonborn,Medium,cc
+Light Dragon Wyrmling,Dragon,,Medium,cc
+Light Drake,Dragon,,Tiny,tob2
+Light Eater,Aberration,,Small,tob3
+Likho,Monstrosity,,Medium,tob
+Liminal Drake,Dragon,,Large,tob2
+Lindwurm,Dragon,,Large,tob
+Liosalfar,Elemental,,Large,tob
+Living Colossus,Construct,,gargantuan,blackflag
+Living Shade,Fey,,Medium,cc
+Living Soot,Elemental,,Large,tob3
+Living Star,Celestial,,Huge,cc
+Living Wick,Construct,,Small,tob
+"Lizard, Giant",Beast,,large,blackflag
+Lizardfolk Chosen One,Humanoid,,Medium,menagerie
+Lizardfolk Ruler,Humanoid,,medium,blackflag
+Lizardfolk Shaman,Humanoid,,medium,blackflag
+Lobe Lemur,Monstrosity,,Small,tob3
+Locksmith,Construct,,Medium,tob2
+Lord Zombie,Undead,,Medium,cc
+Lord of the Hunt,Fey,,Medium,tob-2023
+Lorelei,Fey,,Medium,tob
+Lost Minotaur,Undead,,Large,cc
+Lotus Golem,Construct,,Large,cc
+Lou Carcolh,Monstrosity,,Medium,cc
+Loxoda,Monstrosity,,Huge,tob
+Luck Leech,Fey,,Medium,tob2
+Lunar Devil,Fiend,devil,Large,tob
+Lunarian,Fey,,Medium,tob2
+"Lycanthrope, Werecrocodile",Humanoid,,Medium,tob3
+"Lycanthrope, Wereotter",Humanoid,,Medium,tob3
+Lymarien,Fey,,Tiny,tob2
+Lymarien Swarm,Fey,Swarm,Large,tob2
+Lystrosaurus,Beast,,Medium,cc
+Mad Piper,Construct,,Large,tob2
+Mage Apprentice,Humanoid,Any Lineage,medium,blackflag
+Magma Octopus,Elemental,,Large,tob2
+Magnetic Elemental,Elemental,,Large,tob2
+Mahoru,Monstrosity,,Large,tob
+Major Malleable,Aberration,,Huge,tob2
+Malakbel,Fiend,demon,Medium,tob
+Malcubus,Fiend,,Medium,menagerie
+Mallqui,Undead,,Medium,tob
+Malmbjorn,Monstrosity,,Huge,tob3
+Malphas,Fey,,Medium,tob-2023
+Malphas (Storm Crow),Fey,,Medium,tob
+Mamura,Aberration,fey,Small,tob
+Manabane Scarab Swarm,Beast,Swarm,Medium,tob
+Manastorm Golem,Construct,,Medium,cc
+Mandrake,Plant,,Tiny,cc
+Mandriano,Plant,,Large,cc
+Manggus,Giant,shapechanger,Large,tob2
+Mangrove Treant,Plant,,Huge,tob2
+Map Mimic,Aberration,shapechanger,Tiny,tob
+Mari Lwyd,Undead,,Large,tob2
+Marid,Elemental,,Large,menagerie
+Marid Noble,Elemental,,Large,menagerie
+Marsh Dire,Undead,,Medium,tob2
+Mask Wight,Undead,,Medium,tob
+Massive Malleable,Aberration,,Gargantuan,tob2
+Master Alchemist,Humanoid,Any Lineage,medium,blackflag
+Master Assassin,Humanoid,,Medium,menagerie
+Master Thief,Humanoid,,Medium,menagerie
+Matriarch Serpentine Lamia,Monstrosity,,Large,cc
+Mavka,Undead,,Medium,tob
+Mbielu,Beast,,Huge,tob
+Mead Archon,Celestial,,Medium,tob2
+Mechanist,Humanoid,Any Lineage,medium,blackflag
+Mechuiti,Fiend,,Gargantuan,tob-2023
+Medusa Queen,Monstrosity,,Medium,menagerie
+Meerkat,Beast,,Tiny,tob3
+"Meerkats, Swarm",Beast,,Medium,tob3
+Megantereon,Beast,,Medium,tob3
+Megapede,Monstrosity,,Large,cc
+Mei Jiao Shou,Beast,,Gargantuan,tob2
+Merclops,Giant,,Huge,menagerie
+Merfolk Knight,Humanoid,,Medium,menagerie
+Merrow Mage,Monstrosity,,Large,menagerie
+Mi-Go,Plant,,Medium,tob
+Midnight Sun,Aberration,,Large,tob3
+Millitaur,Monstrosity,,Large,tob
+Mindrot Thrall,Plant,,Medium,tob
+Mindshard,Aberration,,Small,tob3
+Mineral Ooze,Ooze,,Large,tob2
+Minor Malleable,Aberration,,Medium,tob2
+Minotaur Champion,Monstrosity,,Huge,menagerie
+"Minotaur, Ravening",Monstrosity,,Large,tob3
+Minstrel,Humanoid,,Medium,menagerie
+Mirage Monster,Monstrosity,,Huge,menagerie
+Mirager,Fey,shapechanger,Medium,tob
+Mire Fiend,Fiend,Demon,medium,blackflag
+Miremal,Fey,,Small,tob
+Miremuck Goblin King,Humanoid,,Medium,menagerie
+Mirror Hag,Fey,,Medium,tob
+Mithral Dragon Wyrmling,Dragon,,Medium,tob-2023
+Mngwa,Aberration,,Medium,tob
+Moderate Malleable,Aberration,,Large,tob2
+Mold Zombie,Undead,,Medium,cc
+Monarch Skeleton,Undead,,Medium,cc
+Monkey King,Celestial,,Medium,cc
+Monkey'S Bane Vine,Plant,,Large,tob3
+Monolith Champion,Construct,,Large,tob
+Monolith Footman,Construct,,Large,tob
+Moon Drake,Dragon,,Medium,cc
+Moon Nymph,Aberration,,Medium,cc
+Moon Weaver,Beast,,Small,tob3
+Moonchild Naga,Monstrosity,,Large,cc
+Moonkite,Celestial,,Large,tob2
+Moonless Hunter,Fey,,Medium,tob3
+Moonlit King,Fey,,Medium,tob-2023
+Moonweb,Aberration,,Medium,tob3
+Moppet,Construct,,Tiny,tob3
+Mordant Snare,Aberration,,Gargantuan,tob
+Mordovermis,Aberration,,large,blackflag
+Morko,Fey,,Small,cc
+Morphoi,Plant,shapechanger,Medium,tob
+Mortifera,Aberration,,Large,tob3
+Moss Lurker,Humanoid,,Small,tob
+Mountain Dryad,Fey,,Huge,tob2
+Mountain Dwarf Defender,Humanoid,,Medium,menagerie
+Mountain Dwarf Lord,Humanoid,,Medium,menagerie
+Mountain Dwarf Soldier,Humanoid,,Medium,menagerie
+Mountain Giant,Giant,,Gargantuan,cc
+Mountain Nymph,Fey,,Medium,tob2
+Mountain Strider,Monstrosity,,Large,tob2
+Mud Golem,Construct,,Small,cc
+Mudmutt,Monstrosity,,Large,tob3
+"Mummy, Peat",Undead,,Medium,tob3
+Muraenid,Monstrosity,,Large,tob3
+Murgrik,Aberration,,Large,tob2
+Murmuring Worm,Aberration,,Huge,menagerie
+Musk Deer,Beast,,Tiny,tob3
+"Musk Deer, Swarm",Beast,,Medium,tob3
+Mycolid Commoner,Plant,,small,blackflag
+Mycolid Spore Lord,Plant,,medium,blackflag
+Mydnari,Humanoid,,Medium,tob2
+Myling,Undead,,Small,tob
+Myrmex,Elemental,,Medium,tob3
+Myrmex Speaker,Elemental,,Large,tob3
+"Myrmex, Young",Elemental,,Small,tob3
+Mystic,Humanoid,satarre,Medium,tob2
+Mytholabe,Construct,,Large,cc
+Nachzehrer,Undead,,Medium,cc
+Naiad,Fey,,Medium,menagerie
+Naina,Dragon,shapechanger,Large,tob
+Naizu-Ha,Fey,kami,Small,tob2
+Nalusa Falaya,Aberration,,Medium,cc
+Nariphon,Plant,,Huge,tob3
+Narshark,Monstrosity,,Large,tob2
+Nautiloid,Elemental,,Gargantuan,tob3
+Necrohydra,Undead,,Huge,tob-2023
+Necromancer,Humanoid,,Medium,menagerie
+Necrophage Ghast,Undead,,Medium,cc
+Necrotech Bonecage Constrictor,Undead,,Huge,tob3
+Necrotech Reaver,Undead,,Huge,tob3
+Necrotech Thunderer,Undead,,Huge,tob3
+Necrotic Tick,Beast,,Tiny,cc
+Neophron,Fiend,"demon, shapechanger",Medium,cc
+Nephirron Devil,Fiend,devil,Huge,tob2
+Ngobou,Beast,,Large,tob
+Nharyth,Aberration,,Huge,tob2
+Nian,Monstrosity,,Large,cc
+Nichny,Fey,,Medium,tob
+Night Scorpion,Beast,,Large,tob
+Nightgarm,Monstrosity,,Large,tob
+Nightgaunt,Aberration,,Large,cc
+Nihileth,Undead,,Large,tob-2023
+Nihilethic Dominator,Undead,,Large,tob-2023
+Nihilethic Zombie,Undead,,Medium,tob
+Nilbog,Humanoid,,Small,menagerie
+Ningyo,Aberration,,Small,cc
+Niya-Atha Raja,Fey,,Medium,tob3
+Niya-Atha Sorcerer,Fey,,Medium,tob3
+Niya-Atha Warrior,Fey,,Medium,tob3
+Nkosi,Humanoid,"shapechanger, nkosi",Medium,tob
+Nkosi Pridelord,Humanoid,"shapechanger, nkosi",Medium,tob
+Nkosi War Ostrich,Beast,,Large,tob
+Noctiny,Humanoid,noctiny,Medium,tob
+Nodosaurus,Beast,,Large,cc
+Noth-norren,Elemental,,Gargantuan,tob2
+Npc: Apostle,Humanoid,,Medium,tob3
+Npc: Atavist,Humanoid,,Medium,tob3
+Npc: Breathstealer,Humanoid,,Medium,tob3
+Npc: Cultist Psychophant,Humanoid,,Medium,tob3
+Npc: Field Commander,Humanoid,,Medium,tob3
+Npc: First Servant,Humanoid,,Medium,tob3
+Npc: Fixer,Humanoid,,Medium,tob3
+Npc: Frost-Afflicted,Humanoid,,Medium,tob3
+Npc: Infested Duelist,Humanoid,,Medium,tob3
+Npc: Infiltrator,Humanoid,,Medium,tob3
+Npc: Merchant Captain,Humanoid,,Medium,tob3
+Npc: Warlock Of The Genie Lord,Humanoid,,Medium,tob3
+Npc: Wind Acolyte,Humanoid,,Medium,tob3
+Nullicorn,Aberration,,Large,tob3
+Nyctli,Fey,,Tiny,tob2
+Nyctli Swarm,Fey,Swarm,Large,tob2
+Oaken Sentinel,Plant,,Huge,tob3
+Oasis Keeper,Monstrosity,,Huge,tob2
+Obeleric,Aberration,,Medium,tob3
+Obsidian Ophidian,Elemental,,Huge,tob3
+"Octopus, Giant",Beast,,large,blackflag
+Oculo Swarm,Aberration,Swarm,Large,tob
+Offal Walker,Undead,,Medium,tob3
+"Ogre Chieftain, Corrupted",Giant,,Large,tob
+Ogre Flesh Heap,Undead,,Large,menagerie
+Ogre Mage,Giant,,Large,menagerie
+"Ogre, Alleybasher",Giant,,Large,tob3
+"Ogre, Black Sun",Giant,,Large,tob3
+"Ogre, Cunning Artisan",Giant,,Large,tob3
+"Ogre, Kadag",Giant,,Large,tob3
+"Ogre, Rainforest",Giant,,Large,tob3
+"Ogre, Rockchewer",Giant,,Huge,tob3
+"Ogre, Void Blessed",Giant,,Large,tob3
+Ogrekin,Humanoid,,Medium,menagerie
+Ogrepede,Undead,,Huge,tob2
+Old Salt,Undead,,Medium,tob3
+Oliphaunt,Beast,,Gargantuan,cc
+One-Headed Clockwork Dragon,Construct,,Large,cc
+One-Horned Ogre,Giant,,Large,tob2
+Onyx Magistrate,Construct,,Large,tob2
+Oozasis,Ooze,,Gargantuan,tob
+"Ooze, Leavesrot",Ooze,,Large,tob3
+"Ooze, Manure",Ooze,,Medium,tob3
+"Ooze, Scintillating",Ooze,,Large,tob3
+"Ooze, Shoal",Ooze,,Gargantuan,tob3
+"Ooze, Sinkhole",Ooze,,Gargantuan,tob3
+"Ooze, Sinoper",Ooze,,Medium,tob3
+"Ooze, Snow",Ooze,,Huge,tob3
+Ophanim,Celestial,,Large,cc
+Ophidiotaur,Monstrosity,,Large,tob2
+Ophinix,Monstrosity,,Large,tob2
+Ophio Fungus,Plant,,Huge,tob2
+Orc Warlord,Humanoid,,medium,blackflag
+Orca,Beast,,huge,blackflag
+Orcish Wildling Minstrel,Humanoid,,Medium,menagerie
+Ork Urk,Humanoid,,Medium,menagerie
+Orniraptor,Monstrosity,,Small,tob2
+Orobas Devil,Fiend,devil,Large,tob
+Orphan of the Black,Fey,,Small,tob2
+Orthrus,Monstrosity,,Medium,cc
+Ortifex,Undead,,Medium,tob2
+Ostinato,Aberration,,Medium,tob
+Oth,Aberration,shoth,Large,cc
+Otterfolk,Humanoid,otterfolk,Small,tob2
+Ouroban,Humanoid,dragonborn,Medium,cc
+Ouroboros,Dragon,,Huge,cc
+Overshadow,Undead,,Large,tob2
+Owl Harpy,Monstrosity,,Medium,tob
+"Owl, Giant",Beast,,large,blackflag
+Owlbear Recluse,Monstrosity,,Large,menagerie
+Pact Drake,Dragon,,Small,cc
+Pact Lich,Undead,,Medium,cc
+Pact Vampire,Undead,,Medium,tob-2023
+Painted Phantasm,Construct,,Medium,tob3
+Pal-Rai-Yuk,Monstrosity,,Huge,tob2
+Pale Screamer,Aberration,,Medium,tob2
+Paper Drake,Dragon,,Small,tob
+Paper Golem,Construct,,Tiny,cc
+Paper Golem Swarm,Construct,,Medium,cc
+Parzz’val,Aberration,,Large,tob2
+Pattern Dancer,Humanoid,elf,Medium,cc
+Peat Mammoth,Plant,,Huge,tob2
+Pech,Elemental,,Small,cc
+Pech Lithlord,Elemental,,Small,cc
+Pech Stonemaster,Elemental,,Small,cc
+Pelagic Blush Worm,Monstrosity,,Gargantuan,tob3
+Peluda Drake,Dragon,,Large,cc
+Peri,Elemental,,Small,tob3
+Peryton,Monstrosity,,Large,menagerie
+Pescavitus,Celestial,,Small,tob3
+Pestilence Swarm,Beast,Swarm,Medium,tob2
+Phantom,Undead,,Medium,cc
+Phase Giant,Giant,,Huge,tob2
+Phase Monster,Monstrosity,,Large,menagerie
+Philosopher's Ghost,Ooze,,Medium,cc
+Phoenixborn,Humanoid,,Medium,tob3
+Phoenixborn Sorcerer,Humanoid,,Medium,tob3
+Piasa,Dragon,,Large,cc
+Piercer,Monstrosity,,Small,menagerie
+Pillar of the Lost Magocracy,Construct,,Huge,cc
+Pine Doom,Plant,,Huge,tob2
+Pirate,Humanoid,,Medium,menagerie
+Pirate Captain,Humanoid,,Medium,menagerie
+Pishacha,Fiend,shapechanger,Medium,cc
+Pit Fiend General,Fiend,,Huge,menagerie
+Pixie,Fey,,Tiny,menagerie
+Pixie’s Umbrella,Plant,,Small,tob2
+Pixiu,Monstrosity,,Large,cc
+Plague Spirit,Fey,,Medium,tob2
+Planewatcher,Celestial,,Medium,tob-2023
+Plaresh,Fiend,demon,Medium,cc
+Pombero,Fey,,Medium,tob
+Porcellina,Beast,,Tiny,tob3
+Possessed Pillar,Construct,,Large,tob
+Preta,Undead,,Medium,cc
+Primal Oozer,Aberration,,Medium,tob2
+Primordial Matriarch,Elemental,,Gargantuan,tob3
+Primordial Surge,Elemental,,Gargantuan,tob3
+Prismatic Beetle Swarm,Beast,Swarm,Medium,tob
+Pseudodragon Familiar,Dragon,,Tiny,menagerie
+Psoglav,Fiend,,Large,tob-2023
+Psoglav Demon,Fiend,demon,Large,tob
+Psychic Vampire,Undead,,Medium,tob2
+Pteranodon,Beast,,Large,menagerie
+Puffinfolk,Humanoid,,Small,tob3
+Pugilist,Humanoid,,Medium,menagerie
+Purple Slime,Ooze,,Large,cc
+Pustulent Shambler,Ooze,,Gargantuan,tob2
+Putrescent Slime,Ooze,,Medium,tob2
+Putrid Haunt,Undead,,Medium,tob
+Pyrite Pile,Elemental,,Large,tob3
+Pyrohydra,Monstrosity,,Huge,menagerie
+Pyrrhic Podthrower,Plant,,Small,tob3
+Púca,Fey,,Large,tob3
+Qiqirn,Monstrosity,,Small,tob2
+Qorgeth,Fiend,,Gargantuan,tob-2023
+Quagga,Monstrosity,,Medium,tob3
+Quasit Familiar,Fiend,,Tiny,menagerie
+Queen of Night and Magic,Fey,,Medium,tob-2023
+Queen of Witches,Fey,,Large,tob-2023
+Quickserpent,Beast,,Large,tob2
+Quicksilver Siege Orb,Construct,,Small,tob-2023
+Quickstep,Fey,,Small,cc
+Quiet Soul,Undead,,Medium,cc
+"Quipper, Swarm of Quippers",Swarm,,medium,blackflag
+Qumdaq,Elemental,,Small,tob3
+Quoreq,Aberration,,Medium,tob2
+Qwyllion,Aberration,,Medium,tob
+Radiant Spark Swarm,Elemental,Swarm,Medium,tob2
+Rafflesian,Plant,,Small,tob3
+Rageipede,Beast,,Small,cc
+"Rakshasa, Myrmidon",Fiend,,Medium,tob3
+"Rakshasa, Pustakam",Fiend,,Small,tob3
+"Rakshasa, Servitor",Fiend,,Medium,tob3
+"Rakshasa, Slayer",Fiend,,Medium,tob3
+Ramag,Humanoid,ramag,Medium,tob
+Ramag Portal Master,Humanoid,ramag,Medium,cc
+Raptor,Beast,,Medium,menagerie
+Rat King,Monstrosity,,Medium,tob
+"Rat, Giant",Beast,,small,blackflag
+"Rat, Swarm of Rats",Swarm,,medium,blackflag
+Ratatosk,Celestial,,Tiny,tob
+Ratatosk Warlord,Celestial,,Small,cc
+Ratfolk,Humanoid,ratfolk,Small,tob
+Ratfolk Mercenary,Humanoid,ratfolk,Small,cc
+Ratfolk Rogue,Humanoid,ratfolk,Small,tob
+Ratfolk Warlock,Humanoid,ratfolk,Small,cc
+Rattok,Fiend,demon,Small,cc
+"Raven, Swarm of Ravens",Swarm,,medium,blackflag
+Ravenala,Plant,,Large,tob
+Ravenfolk Doom Croaker,Humanoid,kenku,Medium,tob
+Ravenfolk Scout,Humanoid,kenku,Medium,tob
+Ravenfolk Warrior,Humanoid,kenku,Medium,tob
+Razorleaf,Plant,,Medium,cc
+Red Hag,Fey,,Medium,tob
+Red-Banded Line Spider,Beast,,Tiny,tob
+Redcap,Fey,,Medium,tob
+Relentless Hound,Undead,,Medium,tob3
+Remorhaz Spawn,Monstrosity,,Large,menagerie
+Repository,Construct,,Medium,tob2
+Resinous Frog,Beast,,Small,tob2
+Revenant,Undead,,Medium,menagerie
+Revilock,Humanoid,,Medium,menagerie
+Rift Swine,Aberration,,Large,tob
+Righteous Sentinel,Construct,,Large,tob2
+Rime Worm,Elemental,,Large,tob-2023
+Rime Worm Grub,Elemental,,Medium,tob
+Rimewing,Beast,,Small,cc
+Ring Servant,Construct,,Large,cc
+Risen Reaver,Undead,,Large,tob
+River Dragon Wyrmling,Dragon,,Medium,menagerie
+River King,Fey,,Medium,tob-2023
+Roachling Lord,Humanoid,roachling,Small,tob
+Roachling Scout,Humanoid,roachling,Small,cc
+Roachling Skirmisher,Humanoid,roachling,Small,tob
+Robot Drone,Construct,,tiny,blackflag
+Roc Juvenile,Beast,,Huge,menagerie
+Rochade,Fey,,Small,tob3
+Rock Roach,Beast,,Medium,tob2
+Rock Salamander,Elemental,,Tiny,tob3
+Rockwood,Elemental,,Huge,tob3
+Roggenwolf,Monstrosity,,Medium,cc
+Rotsam,Ooze,,Tiny,tob2
+Rotsam Swarm,Ooze,Swarm,Large,tob2
+Rotting Wind,Undead,,Large,tob
+Rubezahl,Fiend,demon,Medium,tob
+Ruby Ooze,Ooze,,Medium,cc
+Rum Gremlin,Fey,,Tiny,tob
+Rum Lord,Fey,,Small,tob2
+Runeswarm,Construct,,Large,tob2
+Rusalka,Undead,,Medium,tob
+Rust Drake,Dragon,,Medium,tob
+Sahuagin Champion,Humanoid,,Medium,menagerie
+Salamander Monarch,Elemental,,Large,tob2
+Salamander Noble,Elemental,,Huge,menagerie
+Salamander Nymph,Elemental,,Medium,menagerie
+Salt Devil,Fiend,devil,Medium,tob
+Salt Golem,Construct,,Large,tob
+Sammael,Celestial,,Medium,cc
+Sand Hag,Monstrosity,,Medium,tob
+Sand Ray,Aberration,,Large,menagerie
+Sand Silhouette,Undead,,Medium,tob
+Sand Spider,Beast,,Large,tob
+Sand Worm,Monstrosity,,Gargantuan,menagerie
+Sanddrift Drake,Dragon,,Large,tob2
+Sandman,Celestial,,Medium,tob
+Sandwyrm,Dragon,,Large,tob
+Sap Demon,Ooze,,Small,tob
+Sapphire Dragon Wyrmling,Dragon,,Medium,menagerie
+Sapphire Jelly,Ooze,,Medium,tob2
+Sarcophagus Slime,Undead,,Medium,tob
+Sarsaok,Monstrosity,,Huge,tob2
+Sasori Fukurowashi,Fey,kami,Medium,tob2
+Sasquatch,Beast,,Large,tob2
+Satarre,Humanoid,,medium,blackflag
+Sathaq Worm,Elemental,,Huge,tob
+Savager,Beast,,Large,tob
+Savior Lumen,Celestial,,Large,tob3
+Sazakan,Elemental,,Medium,tob3
+"Scarab, Ruin",Undead,,Large,tob3
+"Scarab, Suncatcher",Beast,,Gargantuan,tob3
+Scarecrow,Construct,,Medium,menagerie
+Scarecrow Harvester,Construct,,Medium,menagerie
+Scarlet Ibis,Monstrosity,,Medium,tob2
+Scarsupial,Beast,,Small,tob3
+Scheznyki,Fey,,Small,tob
+Scitalis,Monstrosity,,Large,cc
+Scorch Drake,Dragon,,large,blackflag
+Scorchrunner Jackal,Monstrosity,,Medium,tob3
+Scorpion Cultist,Humanoid,any race,Medium,tob
+Scorpionfolk,Monstrosity,,Large,menagerie
+Scorpionfolk Imperator,Monstrosity,,Large,menagerie
+Scrag,Giant,,Large,menagerie
+Scribe Devil,Fiend,devil,Medium,tob2
+Scrofin,Fey,,Medium,tob2
+Scroll Mummy,Undead,,Medium,tob2
+Sea Dragon Wyrmling,Dragon,,Medium,tob
+Sea Serpent,Monstrosity,,Gargantuan,menagerie
+Seahorse,Beast,,Tiny,menagerie
+"Seahorse, Giant",Beast,,large,blackflag
+Selang,Fey,,Medium,tob
+Sentinel in Darkness,Construct,,Large,cc
+Serpentfolk of Yig,Humanoid,,Medium,cc
+Serpentine Lamia,Monstrosity,,Medium,cc
+Serpopard,Beast,,Large,tob
+Servant of Yig,Aberration,,Medium,cc
+Servant of the Unsated God,Undead,,Medium,tob2
+Servant of the Vine,Humanoid,elf,Medium,cc
+Sewer Weird,Elemental,,Large,tob3
+Shabti,Construct,,Medium,tob
+Shadhavar,Monstrosity,,Large,tob
+Shadow Antipaladin,Humanoid,,Small,tob-2023
+Shadow Beast,Fey,,Medium,tob
+Shadow Blight,Plant,,Small,cc
+Shadow Boxer,Fey,,Small,tob2
+Shadow Demon,Fiend,,Medium,menagerie
+Shadow Dragon Wyrmling,Dragon,,Medium,menagerie
+Shadow Elf Champion Warrior,Humanoid,,Medium,menagerie
+Shadow Elf High Priest,Humanoid,,Medium,menagerie
+Shadow Elf Mage,Humanoid,,Medium,menagerie
+Shadow Elf Spellcaster Drider,Monstrosity,,Large,menagerie
+Shadow Elf Warrior,Humanoid,,Medium,menagerie
+Shadow Fey,Humanoid,elf,Medium,tob
+Shadow Fey Ambassador,Humanoid,elf,Medium,cc
+Shadow Fey Duelist,Humanoid,elf,Medium,tob
+Shadow Fey Enchantress,Humanoid,shadow fey,Medium,tob
+Shadow Fey Forest Hunter,Humanoid,elf,Medium,tob
+Shadow Fey Guardian,Humanoid,elf,Large,tob
+Shadow Fey Poisoner,Humanoid,elf,Medium,cc
+Shadow Giant,Giant,,Huge,tob2
+Shadow Goblin,Humanoid,goblinoid,Small,cc
+Shadow Lurker,Fey,,Medium,tob3
+Shadow Ooze,Ooze,,Medium,cc
+Shadow River Lord,Undead,,Medium,cc
+Shadow Skeleton,Undead,,Medium,cc
+Shadow of Death,Celestial,,Large,tob2
+Shantak,Monstrosity,,Large,cc
+Shard Swarm,Construct,,Medium,cc
+"Shark, Giant",Beast,,huge,blackflag
+"Shark, Hunter",Beast,,large,blackflag
+"Shark, Reef",Beast,,medium,blackflag
+Sharkjaw Skeleton,Undead,,Large,tob
+Shellycoat,Fey,,Medium,tob
+Shetani,Fiend,,Medium,tob3
+Shiftshroom,Plant,shapechanger,Medium,tob2
+Shimmer Seal,Beast,,Medium,tob2
+Shockwing,Beast,,Small,cc
+Shoggoth,Aberration,,Huge,tob
+Shoreline Scrapper,Beast,,Large,cc
+Shriekbat,Monstrosity,,Huge,tob2
+Shroud,Undead,,Medium,tob
+Shroud Ray,Aberration,,Large,menagerie
+Shukankor,Aberration,,Huge,tob2
+Shurale,Fey,,Medium,tob2
+Sigilian,Construct,,Medium,cc
+Sila,Elemental,Outsider,large,blackflag
+Silenal,Fey,,Small,tob2
+Silent Crier,Fiend,,Medium,tob3
+Silver Dragon Wyrmling Skeleton,Undead,,Medium,tob2
+Simhamukha,Celestial,dakini,Huge,cc
+Simurg,Celestial,,Gargantuan,cc
+Sinstar,Plant,,Tiny,tob3
+Sinstar Thrall,Plant,,Medium,tob3
+Siren,Monstrosity,,Medium,menagerie
+Skein Witch,Celestial,,Medium,tob
+Skeletal Champion,Undead,,Medium,menagerie
+Skeletal Tyrannosaurus Rex,Undead,,Huge,menagerie
+Skeletal Warhorse,Undead,,Large,menagerie
+Skeleton Horde,Undead,,Large,menagerie
+Skin Bat,Undead,,Small,tob
+Skitterhaunt,Ooze,,Large,tob
+Skull Drake,Dragon,,Medium,cc
+Skull Lantern,Undead,,Tiny,cc
+Skullbloom,Plant,,medium,blackflag
+Skydancer,Humanoid,any race,Medium,taldorei
+Sleipnir,Monstrosity,,Large,cc
+Slithy Tove,Monstrosity,,Small,tob3
+Slow Storm,Elemental,,Huge,tob
+Sluagh Swarm,Fey,Swarm,Medium,tob
+Smaragdine Golem,Construct,,Large,tob
+Snake Lamia,Monstrosity,,Large,menagerie
+Snake with a Hundred Mage Hands,Monstrosity,,Small,tob2
+"Snake, Constrictor",Beast,,large,blackflag
+"Snake, Flying",Beast,,tiny,blackflag
+"Snake, Giant Constrictor",Beast,,huge,blackflag
+"Snake, Giant Poisonous",Beast,,medium,blackflag
+"Snake, Poisonous",Beast,,tiny,blackflag
+"Snake, Swarm of Poisonous Snakes",Swarm,,medium,blackflag
+Snallygaster,Aberration,,Huge,tob3
+Snatch Bat,Aberration,,Medium,tob3
+Snow Cat,Beast,,Medium,cc
+Snow Giant,Giant,,Huge,tob2
+Snow Hag,Fey,,Medium,cc
+Snow Queen,Fey,,Medium,tob-2023
+Snow Terror,Fiend,shapechanger,Large,tob2
+Sodwose,Plant,,Medium,tob3
+Soil Snake,Construct,,Huge,tob3
+Soldier,Humanoid,,Medium,menagerie
+Soldier Squad,Humanoid,,Large,menagerie
+Somberweave,Fey,,Medium,tob2
+Son Of Fenris,Monstrosity,,Huge,tob
+Song Angel,Celestial,,Large,cc
+Sootwing,Beast,,Small,cc
+Sooze,Aberration,shoth,Medium,cc
+Soul Eater,Fiend,,Medium,tob
+Spark,Elemental,,Tiny,tob
+Spark Mephit,Elemental,,Small,menagerie
+Spawn Of Arbeyach,Fiend,devil,Medium,tob
+Spawn of Akyishigal,Fiend,,Medium,tob-2023
+Spawn of Alquam,Fiend,demon,Large,tob2
+Spawn of Chernobog,Fiend,,Large,cc
+Spawn of Hriggala,Fiend,demon,Huge,tob2
+Spawn of Rhopalocerex,Fiend,demon,Large,tob2
+Speaker to the Darkness,Humanoid,derro,Small,cc
+Spectral Guardian,Undead,,Medium,tob
+Spell-warped Chuul,Aberration,,Large,menagerie
+Spellhound,Monstrosity,,Large,tob2
+Sphinx,Monstrosity,,Large,menagerie
+Spider Drake,Dragon,,Large,cc
+Spider Of Leng,Aberration,,Large,tob
+Spider Thief,Construct,,Small,tob
+"Spider, Giant",Beast,,large,blackflag
+"Spider, Giant Wolf",Beast,,medium,blackflag
+Spinosaurus,Beast,,Gargantuan,tob
+Spire Walker,Fey,,Tiny,tob
+Spirit Lamp,Undead,,Medium,cc
+Splinter Matron,Fey,,Medium,tob3
+Sporous Crab,Beast,,Small,tob2
+Spree,Fiend,demon,Small,cc
+Spurred Water Skate,Beast,,Large,tob2
+Spymaster,Humanoid,,Medium,menagerie
+Ssadar,Humanoid,,Medium,tob2
+Stained-Glass Moth,Construct,,Small,tob3
+Star Crow,Aberration,,tiny,blackflag
+Star Drake,Dragon,,Large,tob
+Star Spawn Of Cthulhu,Fiend,,Large,tob
+Star-Nosed Diopsid,Aberration,,Large,tob3
+Stargazer,Monstrosity,,Huge,tob3
+Starving Specter,Undead,,Medium,tob3
+Steam Golem,Construct,,Large,tob
+Stegosaurus,Beast,,Huge,menagerie
+Stellar Rorqual,Aberration,,Gargantuan,tob2
+Stone Colossus,Construct,,Gargantuan,menagerie
+Stone Creeper,Plant,,Medium,tob2
+Stone Giant Stonetalker,Giant,,Huge,menagerie
+Stone Guardian,Construct,,Large,menagerie
+Stone-Eater Slime,Ooze,,Small,tob3
+Stoneguard,Humanoid,any race,Medium,taldorei
+Storm Giant Monarch,Giant,,Huge,menagerie
+Storm Lord,Elemental,,Huge,cc
+Storm Maiden,Elemental,,Medium,tob2
+Storm Spirit,Elemental,,Medium,cc
+Stormboar,Monstrosity,,Large,tob2
+Stout Halfling Guard,Humanoid,,Small,menagerie
+Strider,Humanoid,,Medium,menagerie
+Strife,Fey,,Small,tob-2023
+Strobing Fungus,Plant,,Medium,tob2
+Stryx,Monstrosity,,Tiny,tob
+Stuhac,Fiend,,Medium,tob
+Stygian Fat-Tailed Scorpion,Beast,,Tiny,tob
+Subek,Humanoid,subek,Large,tob
+Succubus,Fiend,Shapechanger,medium,blackflag
+Sulsha,Humanoid,simian,Large,tob2
+Sunflower Sprite,Fey,,Small,tob3
+Sunset Raptor,Monstrosity,,Medium,cc
+Suppurating Ooze,Ooze,,Medium,cc
+Suturefly,Beast,,Tiny,tob
+Swamp Adder,Beast,,Small,tob
+Swamp Lily,Plant,,Medium,tob2
+Swamp Naga,Monstrosity,,Large,tob2
+Swampgas Bubble,Ooze,,Medium,tob2
+Swampgas Shade,Undead,,Medium,tob3
+Swarm of Compsognathus,Beast,Swarm,Medium,tob2
+Swarm of Esteron,Beast,Swarm,Medium,tob2
+Swarm of Fire Dancers,Swarm,,Medium,tob-2023
+Swarm of Khalkos Spawn,Aberration,,Medium,menagerie
+Swarm of Manabane Scarabs,Swarm,,Medium,tob-2023
+Swarm of Prismatic Beetles,Swarm,,Medium,tob-2023
+Swarm of Sluaghs,Swarm,,Medium,tob-2023
+Swarm of Wharflings,Swarm,,Large,tob-2023
+Swarm of Wolf Spirits,Swarm,,Large,tob-2023
+"Swarm, Biting Gnat",Beast,,Medium,tob3
+"Swarm, Gryllus",Construct,,Large,tob3
+"Swarm, Ice Borers",Elemental,,Medium,tob3
+"Swarm, Swamp Slirghs",Elemental,,Large,tob3
+"Swarm, Vampire Blossom",Plant,,Large,tob3
+Swolbold,Humanoid,kobold,Medium,cc
+Talus Flow,Elemental,,Large,tob3
+Tar Ghoul,Undead,,Medium,cc
+Tar Ooze,Ooze,,Large,tob2
+Tatzelwurm,Dragon,,Medium,tob3
+Tembril,Monstrosity,,Large,tob2
+Temple Dog,Celestial,,Medium,tob
+Tendril Puppet,Plant,,Medium,tob-2023
+Terror Bird,Beast,,Large,cc
+Tetomatli,Construct,,Large,tob2
+The Barbed,Humanoid,kobold,Small,cc
+The Flesh,Aberration,,Medium,tob3
+Thin Giant,Giant,,Huge,tob2
+Thorned Sulfurlord,Fiend,,Huge,cc
+Thornheart Guardian,Construct,,Large,tob2
+Thread-Bound Constrictor Snake,Construct,,Huge,cc
+Three-Headed Clockwork Dragon,Construct,,Huge,cc
+Three-Headed Cobra,Monstrosity,,Large,cc
+Thripper,Humanoid,,Medium,tob3
+Thrummren,Celestial,,Gargantuan,tob2
+Thuellai,Elemental,,Huge,tob
+Thunderbird,Monstrosity,,Large,menagerie
+Thursir,Giant,,Large,tob-2023
+Thursir Giant,Giant,,Large,tob
+Tidehunter,Monstrosity,,Huge,tob2
+Tigebra,Monstrosity,,Large,tob3
+"Tiger, Saber-Toothed",Beast,,large,blackflag
+Timingila,Monstrosity,titan,Gargantuan,tob2
+Titanic Dragon Turtle,Dragon,,Titanic,menagerie
+Titanic Kraken,Monstrosity,,Titanic,menagerie
+Titanoboa,Beast,,Gargantuan,tob
+Tophet,Construct,,Huge,tob
+Torch Mimic,Monstrosity,,Tiny,tob3
+Tormented Qiqirn,Fiend,,Large,tob2
+Tosculi Drone,Monstrosity,,Small,tob
+Tosculi Elite Bow Raider,Humanoid,tosculi,Medium,tob
+Tosculi Hive Queen,Monstrosity,,Large,tob-2023
+Tosculi Hive-Queen,Monstrosity,,Large,tob
+Tosculi Jeweled Drone,Humanoid,tosculi,Small,cc
+Tosculi Warrior,Monstrosity,,Small,tob
+Transcendent Lunarchida,Aberration,,Medium,tob2
+Trapsmith,Humanoid,,Small,tob-2023
+Treacle,Ooze,,Tiny,tob
+Tree Skinner,Fiend,,Medium,tob2
+Tricenatorus,Monstrosity,,Huge,tob2
+Trickster Priest,Humanoid,,Medium,menagerie
+Tripwire Patch,Plant,,Huge,tob3
+Troglodyte,Humanoid,,Medium,menagerie
+"Troll, Breakwater",Giant,,Large,tob3
+"Troll, Gutter",Giant,,Medium,tob3
+"Troll, Rattleback",Giant,,Large,tob3
+"Troll, Tumor",Giant,,Large,tob3
+Trollkin Fire Shaman,Humanoid,,Medium,tob3
+Trollkin Ironmonger,Humanoid,,Medium,tob3
+Trollkin Ragecaster,Humanoid,,Medium,tob3
+Trollkin Raider,Humanoid,trollkin,Medium,tob2
+Trollkin Reaver,Humanoid,trollkin,Medium,tob
+Trollkin Shaman,Humanoid,trollkin,Medium,cc
+Trollking Grunt,Humanoid,trollkin,Medium,cc
+Truant Devourer,Undead,,Medium,tob3
+Tuberkith,Plant,,Small,tob3
+Tulpa,Undead,,Medium,cc
+Tusked Crimson Ogre,Giant,,Large,cc
+Tusked Skyfish,Aberration,,Large,tob
+Tveirherjar,Undead,,Medium,cc
+Two-Headed Eagle,Monstrosity,,Huge,cc
+Tzepharion,Fiend,devil,Large,tob2
+Ulnorya,Aberration,,Large,tob2
+Umbral Shambler,Aberration,,Medium,tob3
+Umbral Vampire,Fiend,,Medium,tob
+Undead Phoenix,Undead,,Huge,cc
+Underworld Sentinel,Undead,,Huge,tob3
+Unhatched,Undead,,Small,cc
+Unska,Fiend,Demon,medium,blackflag
+Ur-Otyugh,Aberration,,Large,menagerie
+Uraeus,Celestial,,Tiny,tob
+Uridimmu,Celestial,,Large,tob2
+Urochar,Aberration,,Huge,tob-2023
+Urochar (Strangling Watcher),Aberration,,Huge,tob
+Ursa Polaris,Monstrosity,,Large,cc
+Urushi Constrictor,Monstrosity,,Large,tob3
+Ushabti,Construct,,Large,tob
+Ushabti Royal Guard,Construct,,Large,tob-2023
+Vaettir,Undead,,Medium,tob
+Valkruung,Monstrosity,,Tiny,tob2
+Valkyrie,Celestial,,Medium,tob
+Vallowex,Aberration,,Large,tob2
+Vampire Assassin,Undead,,Medium,menagerie
+Vampire Mage,Undead,,Medium,menagerie
+Vampire Patrician,Undead,,Medium,cc
+Vampire Priestess,Undead,,Medium,cc
+Vampire Thrall,Humanoid,Any Lineage,medium,blackflag
+Vampire Warlock - Variant,Undead,shapechanger,Medium,tob
+Vampire Warrior,Undead,,Medium,menagerie
+Vampiric Knight,Undead,,Medium,cc
+Vampiric Vanguard,Undead,,Medium,tob3
+Vanara,Humanoid,simian,Medium,cc
+Vangsluagh,Aberration,,Medium,tob2
+Vapor Lynx,Monstrosity,,Large,tob
+Vellso,Fiend,demon,Medium,cc
+Velociraptor,Beast,,small,blackflag
+Vengeful Ghost,Undead,,Medium,menagerie
+Venom Elemental,Elemental,,Large,cc
+Venom Maw Hydra,Monstrosity,,Huge,cc
+Venomous Mummy,Undead,,Medium,tob
+Vent Linnorm,Dragon,,Gargantuan,tob2
+Veritigibbet,Fey,,Small,tob3
+Vesiculosa,Plant,,Gargantuan,tob
+Veteran Swordbreaker Skeleton,Undead,,Medium,tob2
+Vexxeh,Fiend,,Huge,tob2
+Viiret,Plant,,Large,tob2
+Vila,Fey,,Medium,tob
+Vile Barber,Fey,,Small,tob
+Vine Drake,Dragon,,Medium,tob2
+Vine Golem,Construct,,Medium,tob2
+Vine Lord,Plant,,Medium,tob
+Vine Lord's Tendril Puppet,Plant,,Medium,tob
+Vine Troll Skeleton,Plant,,Large,tob
+Vines of Nemthyr,Plant,,Large,cc
+Virtuoso Lich,Undead,,Medium,tob2
+Void Constructor,Construct,,Medium,tob3
+Void Dragon Wyrmling,Dragon,,Medium,tob
+Void Giant,Giant,,Huge,cc
+Void Knight,Construct,,Medium,tob3
+Voidling,Aberration,,Large,tob
+Voidpool,Ooze,,Large,tob2
+Volguloth,Fiend,,Medium,tob-2023
+Vorthropod,Monstrosity,,Medium,tob3
+"Vulture, Giant",Beast,,large,blackflag
+Vættir,Undead,,Medium,tob-2023
+Wakwak,Beast,,Large,tob3
+Walking Statue,Construct,,Large,menagerie
+Walled Horror,Undead,,Large,tob2
+Wallflower,Plant,,Medium,menagerie
+Wampus Cat,Monstrosity,,Medium,tob
+Wandering Haze,Ooze,,Gargantuan,tob3
+Wanyudo,Fiend,,Large,tob2
+War Horse Skeleton,Undead,,large,blackflag
+War Machine Golem,Construct,,Gargantuan,cc
+War Ostrich,Beast,,Large,tob-2023
+War Wyvern,Dragon,,Large,cc
+Wardu,Aberration,,Medium,tob2
+Warhordling Orc Eye,Humanoid,,Medium,menagerie
+Warhordling Orc War Chief,Humanoid,,Medium,menagerie
+Warhordling Orc Warrior,Humanoid,,Medium,menagerie
+Warlock's Trumpetbloom,Plant,,Large,cc
+Warlords Ghost,Undead,,Medium,menagerie
+Warmth Thief,Fey,,Tiny,tob2
+Warrior,Humanoid,,Medium,menagerie
+Warrior Band,Humanoid,,Large,menagerie
+Wasteland Dragon Wyrmling,Dragon,,Medium,cc
+Water Horse,Fey,shapechanger,Medium,cc
+Water Leaper,Monstrosity,,Large,tob
+Waterkledde,Fiend,,Large,tob3
+Waverider,Humanoid,any race,Medium,taldorei
+"Weasel, Giant",Beast,,medium,blackflag
+Weaving Spider,Construct,,Tiny,tob
+Web Zombie,Undead,,Medium,tob2
+Weeping Treant,Plant,,Huge,tob
+Weirding Scroll,Construct,,Tiny,cc
+Wendigo,Monstrosity,,Medium,cc
+Werebat,Humanoid,"human, shapechanger",Medium,cc
+Werehyena,Humanoid,"gnoll, shapechanger",Medium,cc
+Wereowl,Humanoid,"elf, shapechanger",Medium,tob2
+Wereshark,Humanoid,"human, shapechanger",Large,tob2
+Werynax,Monstrosity,,Large,tob2
+Wharfling,Beast,,Tiny,tob
+Wharfling Swarm,Beast,Swarm,Large,tob
+Whisperer in Darkness,Aberration,,Medium,cc
+White Ape,Monstrosity,,Large,tob
+White Stag,Celestial,,Large,cc
+Wicked Skull,Monstrosity,shapechanger,Tiny,tob2
+Wickerman,Construct,,Huge,cc
+Wild Sirocco,Elemental,,Large,tob3
+Wild Warrior,Humanoid,Any Lineage,medium,blackflag
+Wilderness Crone,Fey,,Medium,tob3
+Will-o-Wisp,Undead,,Small,menagerie
+Willowhaunt,Undead,,Huge,tob2
+Wind Demon,Fiend,demon,Small,cc
+Wind Dragon Wyrmling,Dragon,,Medium,tob-2023
+Wind Eater,Undead,,Medium,cc
+Wind Weasel,Fey,shapechanger,Medium,cc
+Wind Witch,Plant,,Large,tob3
+Wind's Harp,Fiend,devil,Medium,cc
+Windy Wailer,Undead,,Large,tob2
+Winter Hag,Fey,,Medium,menagerie
+Winterghast,Undead,,Medium,tob2
+Wintergrim,Fey,,Small,tob2
+Wirbeln Fungi,Plant,,Small,cc
+Witch Queen,Humanoid,derro,Small,cc
+Witchalder,Plant,,Medium,tob3
+Witchlight,Construct,,Tiny,tob
+Wizard Kobold,Humanoid,kobold,Small,cc
+Woe Siphon,Fey,,Medium,tob2
+Wolf Reaver Dwarf,Humanoid,dwarf,Medium,tob
+Wolf Spirit Swarm,Undead,Swarm,Large,tob
+"Wolf, Dire",Beast,,large,blackflag
+Wolpertinger,Monstrosity,,Tiny,cc
+Wood Elf Scout,Humanoid,,Medium,menagerie
+Wood Elf Sharpshooter,Humanoid,,Medium,menagerie
+Wood Golem,Construct,,Medium,cc
+Wood Herald,Plant,,small,blackflag
+Wood Ward,Construct,,Medium,tob2
+Woodwose,Humanoid,,Medium,cc
+Wormhearted Suffragan,Undead,,Medium,tob
+Wrackwraith,Undead,,Medium,tob3
+Wraith Bear,Undead,,Large,tob2
+Wraith Lord,Undead,,Medium,menagerie
+"Wraith, Oathrot",Undead,,Medium,tob3
+Wyrdling,Humanoid,,medium,blackflag
+Wyrmling Wind Dragon,Dragon,,Medium,tob
+Wyvern Knight,Humanoid,any race,Medium,cc
+Xanka,Construct,,Small,tob
+Xecha,Fiend,,Medium,tob3
+Xenabsorber,Aberration,,Medium,cc
+Xhkarsh,Aberration,,Large,tob
+Xing Tian,Giant,,Huge,tob2
+Xiphus,Fey,,Small,cc
+Yaga Goo,Ooze,,Small,cc
+Yakirian,Humanoid,yakirian,Medium,cc
+Yali,Construct,,Medium,tob3
+Yann-An-Oed,Aberration,,Huge,cc
+Yaojing,Celestial,,Medium,tob2
+Yathon,Humanoid,,Large,tob2
+Yavalnoi,Aberration,,Large,tob2
+Ychen Bannog,Beast,,Gargantuan,tob
+Yek,Fiend,demon,Small,cc
+Yeti,Monstrosity,,Large,menagerie
+Yobbo,Humanoid,,Small,menagerie
+Young Amethyst Dragon,Dragon,,Large,menagerie
+Young Blue Dragon Zombie,Undead,,Large,tob2
+Young Boreal Dragon,Dragon,,Large,tob2
+Young Cave Dragon,Dragon,,Large,tob
+Young Earth Dragon,Dragon,,Large,menagerie
+Young Emerald Dragon,Dragon,,Large,menagerie
+Young Flame Dragon,Dragon,,Large,tob
+Young Imperial Dragon,Dragon,,Large,tob2
+Young Light Dragon,Dragon,,Large,cc
+Young Mithral Dragon,Dragon,,Medium,tob
+Young Red Dragon Zombie,Undead,,Large,menagerie
+Young River Dragon,Dragon,,Large,menagerie
+Young Sapphire Dragon,Dragon,,Large,menagerie
+Young Sea Dragon,Dragon,,Large,tob
+Young Shadow Dragon,Dragon,,Large,menagerie
+Young Spinosaurus,Beast,,Huge,tob
+Young Void Dragon,Dragon,,Large,tob
+Young Wasteland Dragon,Dragon,,Large,cc
+Young Wind Dragon,Dragon,,Large,tob
+Yowler,Undead,,Tiny,tob2
+Yumerai,Fey,,Medium,tob2
+Zalikum,Construct,,Huge,tob2
+Zanskaran Viper,Beast,,Large,tob
+Zaratan,Monstrosity,titan,Gargantuan,tob
+Zeitgeist,Humanoid,,Medium,tob2
+Zilaq,Dragon,,Tiny,tob3
+Zimwi,Giant,,Medium,tob
+Ziphius,Aberration,,Gargantuan,cc
+Zmey,Dragon,,Huge,tob
+Zmey Headling,Dragon,,Medium,tob
+Zombie Horde,Undead,,Large,menagerie
+Zombie Knight,Undead,,Medium,menagerie
+"Zombie, Smokeplume",Undead,,Large,tob3
+"Zombie, Voidclaw",Undead,,Small,tob3
+Zoog,Aberration,,Tiny,cc
+Zoryas,Celestial,,Medium,cc
+Zouyu,Monstrosity,,Huge,tob2
