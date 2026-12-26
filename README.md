@@ -390,8 +390,14 @@ Rendering always uses Eevee (GPU via Metal on Apple Silicon) · `--res 768` · `
 - Colors are painted by shape, not by real paint zones. Think "stylized painted mini", not a
   hand-painted one.
 
-## Data credits
+## Credits
 
-`data/monsters.csv` is monster names, types and sizes from Open5e (open5e.com): the D&D 5.1 SRD
-(Wizards of the Coast, CC-BY-4.0) plus other open-license bestiaries. `data/extra_monsters.csv` lists
-well-known monster names (with creature types) that aren't in those open lists.
+- **Monster names** come through [Open5e](https://open5e.com) from the D&D System Reference Document 5.1 (Wizards of the
+  Coast), *Tome of Beasts* 1, 2 and 3, *Creature Codex* and the *Black Flag Reference Document* (Kobold Press), *Monstrous
+  Menagerie* (EN Publishing) and *Tal'Dorei Campaign Setting* (Green Ronin Publishing). Another 50 well-known D&D names
+  belong to Wizards of the Coast.
+- **Miniatures:** built for the models sculpted by Miguel Zavala ([mz4250 on Patreon](https://www.patreon.com/mz4250)). No
+  models are included.
+
+Authors, licenses and copyright notices are in [CREDITS.md](CREDITS.md). This project is unofficial and not affiliated with
+or endorsed by any of them.
