@@ -100,7 +100,7 @@ ssh -p $PORT $POD "cd /workspace && python3 -m zipfile -e blend_to_mp4_upload.zi
 ```
 
 Setup installs Blender for Linux inside the project, in `blend_to_mp4/blender/`, on the pod's volume so it
-survives restarts. Setup takes about 5 minutes. It must end with **"Eevee renders on the GPU"**, and the check line
+survives restarts (or in `/root/blender` if the volume doesn't allow running programs). Setup takes about 5 minutes. It must end with **"Eevee renders on the GPU"**, and the check line
 should name the RTX 4090. If it says it can't reach the GPU, stop and terminate the pod, because
 rendering would run on the CPU. See troubleshooting below.
 
@@ -110,8 +110,11 @@ Upload your minis to `/workspace/Minis` with the same folder structure as `~/Min
 **3. Upload your minis.** `rsync` resumes if the connection drops; re-run the same command.
 
 ```bash
-rsync -avP --partial -e "ssh -p $PORT" ~/Minis/ $POD:/workspace/Minis/
+rsync -rvP --size-only -e "ssh -p $PORT" ~/Minis/ $POD:/workspace/Minis/
 ```
+
+(Not `rsync -a`: network volumes refuse the owner and permission changes it makes. `--size-only` skips files already
+uploaded; if you edit a mini without changing its size, delete the pod's copy first.)
 
 **4. Render inside tmux**, so it keeps going after you disconnect:
 
@@ -144,10 +147,14 @@ Then **terminate** the pod in the console. A stopped pod still charges for its v
   `NVIDIA_DRIVER_CAPABILITIES=all`, or in a different region.
 - **`Permission denied (publickey)`:** the pod started before your key was added. Add the key to
   `~/.ssh/authorized_keys` from the pod's web terminal, or redeploy.
-- **`chmod: Operation not permitted` under `/workspace`:** normal on RunPod network volumes. Run the scripts with
-  `bash`, as above; they don't need to be executable.
-- **Unpacking Blender fails on the volume:** use the pod's own disk instead, with
-  `BLENDER_PARENT=/root/blender bash /workspace/blend_to_mp4/runpod/setup_runpod.sh`. Run setup again after a restart.
+- **`Permission denied` running `./setup_runpod.sh`, or `chmod: Operation not permitted`:** RunPod network volumes
+  (`/workspace`) refuse permission changes. Don't use `chmod` or `./`; start scripts with `bash`:
+  `bash /workspace/blend_to_mp4/runpod/setup_runpod.sh`.
+- **`git clone` fails with a permission error under `/workspace`:** clone to the pod's own disk and run it from there:
+  `git clone https://github.com/tomboulay/blend_to_mp4.git /root/blend_to_mp4 && bash /root/blend_to_mp4/runpod/setup_runpod.sh`.
+  Keep your models and the output under `/workspace` (`--out /workspace/holograms`), because `/root` is erased when the pod restarts.
+- **Setup says it's using the pod's own disk:** the volume doesn't allow running programs, so Blender went into
+  `/root/blender`. Everything works as usual, but run the setup again if the pod restarts.
 - **Upload is slow:** the speed is limited by your home upload. Start with one subfolder, render it
   while the next uploads, or compress first (`tar czf`); .blend files often shrink a lot.
 - **Pod was interrupted** (Community Cloud): start it again, run `setup_runpod.sh` (fast, Blender is
