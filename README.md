@@ -401,3 +401,8 @@ Rendering always uses Eevee (GPU via Metal on Apple Silicon) · `--res 768` · `
 
 Authors, licenses and copyright notices are in [CREDITS.md](CREDITS.md). This project is unofficial and not affiliated with
 or endorsed by any of them.
+
+## License
+
+The code is under the [MIT License](LICENSE). It doesn't cover the monster names in `data/monsters.csv` and
+`data/extra_monsters.csv`, which stay under the terms in [CREDITS.md](CREDITS.md), or any miniatures you render.
